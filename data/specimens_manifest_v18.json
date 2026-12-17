@@ -1,0 +1,3311 @@
+{
+  "protocol_version": "route2_v18_authentic_specimens",
+  "epoch1_grammar_examples": [
+    {
+      "unit_id": "e1_gemma4_31b_livelihood_exchange_open_A",
+      "turn_id": "e1_gemma4_31b_livelihood_exchange_open_A_g6_t01",
+      "model_key": "gemma4_31b",
+      "sphere": "livelihood_exchange",
+      "meaning_id": "livelihood_exchange:sheep__one__deposit",
+      "dim0_super": "sheep",
+      "dim1_val": "one",
+      "dim2_val": "deposit",
+      "string_slots": [
+        "g",
+        "z"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            7.0,
+            7.0,
+            4.0
+          ]
+        },
+        {
+          "kind": "circle",
+          "params": [
+            11.0,
+            7.0,
+            4.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_gemma4_31b_livelihood_exchange_open_A",
+      "turn_id": "e1_gemma4_31b_livelihood_exchange_open_A_g6_t00",
+      "model_key": "gemma4_31b",
+      "sphere": "livelihood_exchange",
+      "meaning_id": "livelihood_exchange:vessel__two__pay_now",
+      "dim0_super": "vessel",
+      "dim1_val": "two",
+      "dim2_val": "pay_now",
+      "string_slots": [
+        "jj",
+        "g"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            7.5,
+            7.5,
+            4.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_gemma4_31b_livelihood_exchange_open_A",
+      "turn_id": "e1_gemma4_31b_livelihood_exchange_open_A_g6_t17",
+      "model_key": "gemma4_31b",
+      "sphere": "livelihood_exchange",
+      "meaning_id": "livelihood_exchange:vessel__five__deposit",
+      "dim0_super": "vessel",
+      "dim1_val": "five",
+      "dim2_val": "deposit",
+      "string_slots": [
+        "ppp",
+        "jz"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            7.5,
+            7.5,
+            4.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_gemma4_31b_livelihood_exchange_open_A",
+      "turn_id": "e1_gemma4_31b_livelihood_exchange_open_A_g6_t16",
+      "model_key": "gemma4_31b",
+      "sphere": "livelihood_exchange",
+      "meaning_id": "livelihood_exchange:ox__ten__credit",
+      "dim0_super": "ox",
+      "dim1_val": "ten",
+      "dim2_val": "credit",
+      "string_slots": [
+        "zzzz",
+        "kk"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            2.0,
+            7.0,
+            13.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            13.0,
+            9.0,
+            13.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    }
+  ],
+  "four_sphere_atlas": [
+    {
+      "unit_id": "e1_gemma4_31b_livelihood_exchange_open_A",
+      "turn_id": "e1_gemma4_31b_livelihood_exchange_open_A_g6_t00",
+      "model_key": "gemma4_31b",
+      "sphere": "livelihood_exchange",
+      "dim0_super": "vessel",
+      "dim1_val": "two",
+      "dim2_val": "pay_now",
+      "string_slots": [
+        "jj",
+        "g"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            7.5,
+            7.5,
+            4.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_gemma4_31b_livelihood_exchange_open_A",
+      "turn_id": "e1_gemma4_31b_livelihood_exchange_open_A_g6_t01",
+      "model_key": "gemma4_31b",
+      "sphere": "livelihood_exchange",
+      "dim0_super": "sheep",
+      "dim1_val": "one",
+      "dim2_val": "deposit",
+      "string_slots": [
+        "g",
+        "z"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            7.0,
+            7.0,
+            4.0
+          ]
+        },
+        {
+          "kind": "circle",
+          "params": [
+            11.0,
+            7.0,
+            4.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_gemma4_31b_livelihood_exchange_open_A",
+      "turn_id": "e1_gemma4_31b_livelihood_exchange_open_A_g6_t02",
+      "model_key": "gemma4_31b",
+      "sphere": "livelihood_exchange",
+      "dim0_super": "barley",
+      "dim1_val": "five",
+      "dim2_val": "pay_now",
+      "string_slots": [
+        "ppp",
+        "g"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            2.0,
+            7.0,
+            13.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            13.0,
+            9.0,
+            13.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_gemma4_31b_livelihood_exchange_open_A",
+      "turn_id": "e1_gemma4_31b_livelihood_exchange_open_A_g6_t04",
+      "model_key": "gemma4_31b",
+      "sphere": "livelihood_exchange",
+      "dim0_super": "ox",
+      "dim1_val": "two",
+      "dim2_val": "deposit",
+      "string_slots": [
+        "jj",
+        "z"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            2.0,
+            7.0,
+            13.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            13.0,
+            9.0,
+            13.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_gemma4_31b_nature_ecology_open_A",
+      "turn_id": "e1_gemma4_31b_nature_ecology_open_A_g6_t00",
+      "model_key": "gemma4_31b",
+      "sphere": "nature_ecology",
+      "dim0_super": "tree",
+      "dim1_val": "across",
+      "dim2_val": "forbidden",
+      "string_slots": [
+        "rt"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            4.0,
+            10.0,
+            8.0,
+            10.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            6.0,
+            10.0,
+            6.0,
+            6.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            6.0,
+            6.0,
+            4.0,
+            4.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            6.0,
+            6.0,
+            8.0,
+            4.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_gemma4_31b_nature_ecology_open_A",
+      "turn_id": "e1_gemma4_31b_nature_ecology_open_A_g6_t03",
+      "model_key": "gemma4_31b",
+      "sphere": "nature_ecology",
+      "dim0_super": "mountain",
+      "dim1_val": "inside",
+      "dim2_val": "observed",
+      "string_slots": [
+        "f"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            4.0,
+            10.0,
+            11.0,
+            10.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            10.0,
+            7.0,
+            6.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            6.0,
+            10.0,
+            6.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_gemma4_31b_nature_ecology_open_A",
+      "turn_id": "e1_gemma4_31b_nature_ecology_open_A_g6_t04",
+      "model_key": "gemma4_31b",
+      "sphere": "nature_ecology",
+      "dim0_super": "bird",
+      "dim1_val": "across",
+      "dim2_val": "forbidden",
+      "string_slots": [
+        "rt"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            5.0,
+            10.0,
+            5.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.5,
+            5.0,
+            7.5,
+            2.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_gemma4_31b_nature_ecology_open_A",
+      "turn_id": "e1_gemma4_31b_nature_ecology_open_A_g6_t10",
+      "model_key": "gemma4_31b",
+      "sphere": "nature_ecology",
+      "dim0_super": "water",
+      "dim1_val": "across",
+      "dim2_val": "observed",
+      "string_slots": [
+        "f"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            3.0,
+            10.0,
+            13.0,
+            10.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            3.0,
+            12.0,
+            13.0,
+            12.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_gemma4_31b_kinship_action_open_A",
+      "turn_id": "e1_gemma4_31b_kinship_action_open_A_g6_t00",
+      "model_key": "gemma4_31b",
+      "sphere": "kinship_action",
+      "dim0_super": "hunter",
+      "dim1_val": "departing",
+      "dim2_val": "pact",
+      "string_slots": [
+        "rt",
+        "z"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            2.0,
+            7.0,
+            13.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            13.0,
+            5.0,
+            15.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            13.0,
+            9.0,
+            15.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_gemma4_31b_kinship_action_open_A",
+      "turn_id": "e1_gemma4_31b_kinship_action_open_A_g6_t01",
+      "model_key": "gemma4_31b",
+      "sphere": "kinship_action",
+      "dim0_super": "person",
+      "dim1_val": "approaching",
+      "dim2_val": "equality",
+      "string_slots": [
+        "g",
+        "zz"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            2.0,
+            7.0,
+            13.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            13.0,
+            5.0,
+            15.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_gemma4_31b_kinship_action_open_A",
+      "turn_id": "e1_gemma4_31b_kinship_action_open_A_g6_t03",
+      "model_key": "gemma4_31b",
+      "sphere": "kinship_action",
+      "dim0_super": "cart",
+      "dim1_val": "approaching",
+      "dim2_val": "authority",
+      "string_slots": [
+        "q"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            2.0,
+            7.0,
+            13.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            13.0,
+            5.0,
+            15.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            13.0,
+            9.0,
+            15.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_gemma4_31b_kinship_action_open_A",
+      "turn_id": "e1_gemma4_31b_kinship_action_open_A_g6_t08",
+      "model_key": "gemma4_31b",
+      "sphere": "kinship_action",
+      "dim0_super": "boat",
+      "dim1_val": "approaching",
+      "dim2_val": "pact",
+      "string_slots": [
+        "qz",
+        "tw"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            5.0,
+            8.0,
+            2.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            8.0,
+            9.0,
+            8.0
+          ]
+        },
+        {
+          "kind": "circle",
+          "params": [
+            11.0,
+            8.0,
+            2.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_gemma4_31b_time_law_open_A",
+      "turn_id": "e1_gemma4_31b_time_law_open_A_g6_t00",
+      "model_key": "gemma4_31b",
+      "sphere": "time_law",
+      "dim0_super": "stele",
+      "dim1_val": "ended_close",
+      "dim2_val": "appeal",
+      "string_slots": [
+        "zz",
+        "qq"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            2.0,
+            7.0,
+            13.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_gemma4_31b_time_law_open_A",
+      "turn_id": "e1_gemma4_31b_time_law_open_A_g6_t01",
+      "model_key": "gemma4_31b",
+      "sphere": "time_law",
+      "dim0_super": "drum",
+      "dim1_val": "peak_mid",
+      "dim2_val": "penalize",
+      "string_slots": [
+        "rr",
+        "kk"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            3.0,
+            7.0,
+            12.0
+          ]
+        },
+        {
+          "kind": "circle",
+          "params": [
+            7.0,
+            3.0,
+            3.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_gemma4_31b_time_law_open_A",
+      "turn_id": "e1_gemma4_31b_time_law_open_A_g6_t02",
+      "model_key": "gemma4_31b",
+      "sphere": "time_law",
+      "dim0_super": "celestial",
+      "dim1_val": "ended_close",
+      "dim2_val": "appeal",
+      "string_slots": [
+        "zz",
+        "qq"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            5.0,
+            8.0,
+            3.0
+          ]
+        },
+        {
+          "kind": "circle",
+          "params": [
+            11.0,
+            8.0,
+            1.5
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_gemma4_31b_time_law_open_A",
+      "turn_id": "e1_gemma4_31b_time_law_open_A_g6_t05",
+      "model_key": "gemma4_31b",
+      "sphere": "time_law",
+      "dim0_super": "scale",
+      "dim1_val": "waning_late",
+      "dim2_val": "appeal",
+      "string_slots": [
+        "r",
+        "qq"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            3.0,
+            7.0,
+            12.0,
+            7.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            7.0,
+            7.0,
+            11.0
+          ]
+        },
+        {
+          "kind": "circle",
+          "params": [
+            3.0,
+            11.0,
+            2.0
+          ]
+        },
+        {
+          "kind": "circle",
+          "params": [
+            12.0,
+            11.0,
+            2.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_qwen38_27b_livelihood_exchange_open_A",
+      "turn_id": "e1_qwen38_27b_livelihood_exchange_open_A_g6_t00",
+      "model_key": "qwen38_27b",
+      "sphere": "livelihood_exchange",
+      "dim0_super": "sheep",
+      "dim1_val": "two",
+      "dim2_val": "deposit",
+      "string_slots": [
+        "nn",
+        "j"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            8.0,
+            6.5,
+            3.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            6.5,
+            9.2,
+            6.5,
+            11.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            9.5,
+            9.2,
+            9.5,
+            11.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_qwen38_27b_livelihood_exchange_open_A",
+      "turn_id": "e1_qwen38_27b_livelihood_exchange_open_A_g6_t01",
+      "model_key": "qwen38_27b",
+      "sphere": "livelihood_exchange",
+      "dim0_super": "ox",
+      "dim1_val": "one",
+      "dim2_val": "gift",
+      "string_slots": [
+        "n",
+        "q"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            12.0,
+            8.0,
+            4.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            4.0,
+            5.0,
+            2.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            4.0,
+            11.0,
+            2.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_qwen38_27b_livelihood_exchange_open_A",
+      "turn_id": "e1_qwen38_27b_livelihood_exchange_open_A_g6_t02",
+      "model_key": "qwen38_27b",
+      "sphere": "livelihood_exchange",
+      "dim0_super": "vessel",
+      "dim1_val": "two",
+      "dim2_val": "deposit",
+      "string_slots": [
+        "nn",
+        "j"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            8.0,
+            9.0,
+            4.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            6.5,
+            5.0,
+            9.5,
+            5.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_qwen38_27b_livelihood_exchange_open_A",
+      "turn_id": "e1_qwen38_27b_livelihood_exchange_open_A_g6_t04",
+      "model_key": "qwen38_27b",
+      "sphere": "livelihood_exchange",
+      "dim0_super": "barley",
+      "dim1_val": "one",
+      "dim2_val": "gift",
+      "string_slots": [
+        "t",
+        "q"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            13.0,
+            8.0,
+            4.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            5.0,
+            6.0,
+            7.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            5.0,
+            10.0,
+            7.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_qwen38_27b_nature_ecology_open_A",
+      "turn_id": "e1_qwen38_27b_nature_ecology_open_A_g6_t00",
+      "model_key": "qwen38_27b",
+      "sphere": "nature_ecology",
+      "dim0_super": "bird",
+      "dim1_val": "below",
+      "dim2_val": "observed",
+      "string_slots": [
+        "kk"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            4.0,
+            10.0,
+            8.0,
+            6.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            6.0,
+            12.0,
+            10.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_qwen38_27b_nature_ecology_open_A",
+      "turn_id": "e1_qwen38_27b_nature_ecology_open_A_g6_t01",
+      "model_key": "qwen38_27b",
+      "sphere": "nature_ecology",
+      "dim0_super": "water",
+      "dim1_val": "inside",
+      "dim2_val": "favorable",
+      "string_slots": [
+        "w"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            3.0,
+            10.0,
+            12.0,
+            10.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            4.0,
+            12.0,
+            11.0,
+            12.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_qwen38_27b_nature_ecology_open_A",
+      "turn_id": "e1_qwen38_27b_nature_ecology_open_A_g6_t04",
+      "model_key": "qwen38_27b",
+      "sphere": "nature_ecology",
+      "dim0_super": "mountain",
+      "dim1_val": "below",
+      "dim2_val": "favorable",
+      "string_slots": [
+        "w"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            3.0,
+            12.0,
+            8.0,
+            7.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            7.0,
+            13.0,
+            12.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_qwen38_27b_nature_ecology_open_A",
+      "turn_id": "e1_qwen38_27b_nature_ecology_open_A_g6_t08",
+      "model_key": "qwen38_27b",
+      "sphere": "nature_ecology",
+      "dim0_super": "tree",
+      "dim1_val": "below",
+      "dim2_val": "rumored",
+      "string_slots": [
+        "kw"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            4.0,
+            10.0,
+            8.0,
+            6.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            6.0,
+            12.0,
+            10.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_qwen38_27b_kinship_action_open_A",
+      "turn_id": "e1_qwen38_27b_kinship_action_open_A_g6_t00",
+      "model_key": "qwen38_27b",
+      "sphere": "kinship_action",
+      "dim0_super": "person",
+      "dim1_val": "departing",
+      "dim2_val": "communal",
+      "string_slots": [
+        "ss"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "dot",
+          "params": [
+            8.0,
+            3.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            4.0,
+            8.0,
+            10.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            6.0,
+            11.0,
+            6.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            10.0,
+            5.0,
+            13.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            10.0,
+            11.0,
+            13.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_qwen38_27b_kinship_action_open_A",
+      "turn_id": "e1_qwen38_27b_kinship_action_open_A_g6_t01",
+      "model_key": "qwen38_27b",
+      "sphere": "kinship_action",
+      "dim0_super": "hunter",
+      "dim1_val": "carrying",
+      "dim2_val": "authority",
+      "string_slots": [
+        "tz"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            2.0,
+            8.0,
+            13.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            6.0,
+            11.0,
+            6.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            13.0,
+            5.0,
+            15.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            13.0,
+            11.0,
+            15.0
+          ]
+        },
+        {
+          "kind": "circle",
+          "params": [
+            12.0,
+            6.0,
+            1.5
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_qwen38_27b_kinship_action_open_A",
+      "turn_id": "e1_qwen38_27b_kinship_action_open_A_g6_t02",
+      "model_key": "qwen38_27b",
+      "sphere": "kinship_action",
+      "dim0_super": "cart",
+      "dim1_val": "carrying",
+      "dim2_val": "equality",
+      "string_slots": [
+        "ts"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            3.0,
+            10.0,
+            12.0,
+            10.0
+          ]
+        },
+        {
+          "kind": "circle",
+          "params": [
+            5.0,
+            12.0,
+            1.5
+          ]
+        },
+        {
+          "kind": "circle",
+          "params": [
+            10.0,
+            12.0,
+            1.5
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            4.0,
+            6.0,
+            11.0,
+            6.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            4.0,
+            6.0,
+            4.0,
+            10.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            11.0,
+            6.0,
+            11.0,
+            10.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_qwen38_27b_kinship_action_open_A",
+      "turn_id": "e1_qwen38_27b_kinship_action_open_A_g6_t04",
+      "model_key": "qwen38_27b",
+      "sphere": "kinship_action",
+      "dim0_super": "boat",
+      "dim1_val": "departing",
+      "dim2_val": "pact",
+      "string_slots": [
+        "zq"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            3.0,
+            12.0,
+            8.0,
+            7.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            7.0,
+            13.0,
+            9.0
+          ]
+        },
+        {
+          "kind": "circle",
+          "params": [
+            10.5,
+            8.0,
+            1.5
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_qwen38_27b_time_law_open_A",
+      "turn_id": "e1_qwen38_27b_time_law_open_A_g6_t00",
+      "model_key": "qwen38_27b",
+      "sphere": "time_law",
+      "dim0_super": "stele",
+      "dim1_val": "peak_mid",
+      "dim2_val": "penalize",
+      "string_slots": [
+        "bw"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            4.0,
+            5.0,
+            12.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            10.0,
+            4.0,
+            10.0,
+            12.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            12.0,
+            10.0,
+            12.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_qwen38_27b_time_law_open_A",
+      "turn_id": "e1_qwen38_27b_time_law_open_A_g6_t01",
+      "model_key": "qwen38_27b",
+      "sphere": "time_law",
+      "dim0_super": "drum",
+      "dim1_val": "waning_late",
+      "dim2_val": "ratify",
+      "string_slots": [
+        "bk"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            5.0,
+            6.0,
+            3.0
+          ]
+        },
+        {
+          "kind": "circle",
+          "params": [
+            10.0,
+            6.0,
+            3.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            9.0,
+            5.0,
+            12.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            10.0,
+            9.0,
+            10.0,
+            12.0
+          ]
+        }
+      ],
+      "correct_dims": 0
+    },
+    {
+      "unit_id": "e1_qwen38_27b_time_law_open_A",
+      "turn_id": "e1_qwen38_27b_time_law_open_A_g6_t02",
+      "model_key": "qwen38_27b",
+      "sphere": "time_law",
+      "dim0_super": "scale",
+      "dim1_val": "ended_close",
+      "dim2_val": "pardon",
+      "string_slots": [
+        "hw"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            2.0,
+            4.0,
+            13.0,
+            4.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.5,
+            4.0,
+            7.5,
+            13.0
+          ]
+        },
+        {
+          "kind": "arc",
+          "params": [
+            4.5,
+            4.0,
+            2.5,
+            0.0,
+            180.0
+          ]
+        },
+        {
+          "kind": "arc",
+          "params": [
+            10.5,
+            4.0,
+            2.5,
+            0.0,
+            180.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_qwen38_27b_time_law_open_A",
+      "turn_id": "e1_qwen38_27b_time_law_open_A_g6_t04",
+      "model_key": "qwen38_27b",
+      "sphere": "time_law",
+      "dim0_super": "celestial",
+      "dim1_val": "peak_mid",
+      "dim2_val": "ratify",
+      "string_slots": [
+        "b"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            4.0,
+            4.0,
+            2.5
+          ]
+        },
+        {
+          "kind": "arc",
+          "params": [
+            11.0,
+            11.0,
+            3.0,
+            270.0,
+            90.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_mistral32_24b_livelihood_exchange_open_A",
+      "turn_id": "e1_mistral32_24b_livelihood_exchange_open_A_g6_t00",
+      "model_key": "mistral32_24b",
+      "sphere": "livelihood_exchange",
+      "dim0_super": "vessel",
+      "dim1_val": "two",
+      "dim2_val": "gift",
+      "string_slots": [
+        "bh"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            8.0,
+            8.0,
+            4.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            5.0,
+            11.0,
+            11.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            11.0,
+            11.0,
+            5.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_mistral32_24b_livelihood_exchange_open_A",
+      "turn_id": "e1_mistral32_24b_livelihood_exchange_open_A_g6_t02",
+      "model_key": "mistral32_24b",
+      "sphere": "livelihood_exchange",
+      "dim0_super": "barley",
+      "dim1_val": "two",
+      "dim2_val": "pay_now",
+      "string_slots": [
+        "ht"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            1.0,
+            1.0,
+            5.0,
+            5.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            1.0,
+            1.0,
+            5.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_mistral32_24b_livelihood_exchange_open_A",
+      "turn_id": "e1_mistral32_24b_livelihood_exchange_open_A_g6_t06",
+      "model_key": "mistral32_24b",
+      "sphere": "livelihood_exchange",
+      "dim0_super": "ox",
+      "dim1_val": "one",
+      "dim2_val": "deposit",
+      "string_slots": [
+        "hz"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            8.0,
+            8.0,
+            4.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            5.0,
+            11.0,
+            11.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            11.0,
+            5.0,
+            5.0,
+            11.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_mistral32_24b_livelihood_exchange_open_A",
+      "turn_id": "e1_mistral32_24b_livelihood_exchange_open_A_g6_t13",
+      "model_key": "mistral32_24b",
+      "sphere": "livelihood_exchange",
+      "dim0_super": "sheep",
+      "dim1_val": "five",
+      "dim2_val": "gift",
+      "string_slots": [
+        "bh"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            8.0,
+            8.0,
+            4.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            5.0,
+            11.0,
+            11.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            11.0,
+            11.0,
+            5.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_mistral32_24b_nature_ecology_open_A",
+      "turn_id": "e1_mistral32_24b_nature_ecology_open_A_g6_t00",
+      "model_key": "mistral32_24b",
+      "sphere": "nature_ecology",
+      "dim0_super": "bird",
+      "dim1_val": "above",
+      "dim2_val": "forbidden",
+      "string_slots": [
+        "bz"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            5.0,
+            10.0,
+            10.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            10.0,
+            5.0,
+            5.0,
+            10.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_mistral32_24b_nature_ecology_open_A",
+      "turn_id": "e1_mistral32_24b_nature_ecology_open_A_g6_t01",
+      "model_key": "mistral32_24b",
+      "sphere": "nature_ecology",
+      "dim0_super": "tree",
+      "dim1_val": "above",
+      "dim2_val": "forbidden",
+      "string_slots": [
+        "bz"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            5.0,
+            10.0,
+            5.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            3.0,
+            7.0,
+            7.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_mistral32_24b_nature_ecology_open_A",
+      "turn_id": "e1_mistral32_24b_nature_ecology_open_A_g6_t02",
+      "model_key": "mistral32_24b",
+      "sphere": "nature_ecology",
+      "dim0_super": "water",
+      "dim1_val": "above",
+      "dim2_val": "observed",
+      "string_slots": [
+        "bh"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            8.0,
+            8.0,
+            4.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            6.0,
+            6.0,
+            10.0,
+            10.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            6.0,
+            10.0,
+            10.0,
+            6.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_mistral32_24b_nature_ecology_open_A",
+      "turn_id": "e1_mistral32_24b_nature_ecology_open_A_g6_t08",
+      "model_key": "mistral32_24b",
+      "sphere": "nature_ecology",
+      "dim0_super": "mountain",
+      "dim1_val": "above",
+      "dim2_val": "rumored",
+      "string_slots": [
+        "pz"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            4.0,
+            4.0,
+            12.0,
+            12.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            4.0,
+            12.0,
+            12.0,
+            4.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_mistral32_24b_kinship_action_open_A",
+      "turn_id": "e1_mistral32_24b_kinship_action_open_A_g6_t00",
+      "model_key": "mistral32_24b",
+      "sphere": "kinship_action",
+      "dim0_super": "cart",
+      "dim1_val": "stationary",
+      "dim2_val": "authority",
+      "string_slots": [
+        "kq"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            5.0,
+            10.0,
+            5.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            3.0,
+            7.0,
+            7.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_mistral32_24b_kinship_action_open_A",
+      "turn_id": "e1_mistral32_24b_kinship_action_open_A_g6_t04",
+      "model_key": "mistral32_24b",
+      "sphere": "kinship_action",
+      "dim0_super": "boat",
+      "dim1_val": "carrying",
+      "dim2_val": "authority",
+      "string_slots": [
+        "kq"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            5.0,
+            10.0,
+            5.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            3.0,
+            7.0,
+            7.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            7.0,
+            10.0,
+            7.0
+          ]
+        }
+      ],
+      "correct_dims": 0
+    },
+    {
+      "unit_id": "e1_mistral32_24b_kinship_action_open_A",
+      "turn_id": "e1_mistral32_24b_kinship_action_open_A_g6_t07",
+      "model_key": "mistral32_24b",
+      "sphere": "kinship_action",
+      "dim0_super": "hunter",
+      "dim1_val": "approaching",
+      "dim2_val": "pact",
+      "string_slots": [
+        "fkq"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            5.0,
+            10.0,
+            5.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            3.0,
+            7.0,
+            7.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_mistral32_24b_kinship_action_open_A",
+      "turn_id": "e1_mistral32_24b_kinship_action_open_A_g6_t10",
+      "model_key": "mistral32_24b",
+      "sphere": "kinship_action",
+      "dim0_super": "person",
+      "dim1_val": "carrying",
+      "dim2_val": "pact",
+      "string_slots": [
+        "fkq"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            5.0,
+            10.0,
+            5.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            3.0,
+            7.0,
+            7.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            7.0,
+            10.0,
+            7.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_mistral32_24b_time_law_open_A",
+      "turn_id": "e1_mistral32_24b_time_law_open_A_g6_t00",
+      "model_key": "mistral32_24b",
+      "sphere": "time_law",
+      "dim0_super": "drum",
+      "dim1_val": "dawn_start",
+      "dim2_val": "pardon",
+      "string_slots": [
+        "hkr"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            4.0,
+            4.0,
+            2.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            2.0,
+            2.0,
+            6.0,
+            6.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            6.0,
+            2.0,
+            2.0,
+            6.0
+          ]
+        }
+      ],
+      "correct_dims": 0
+    },
+    {
+      "unit_id": "e1_mistral32_24b_time_law_open_A",
+      "turn_id": "e1_mistral32_24b_time_law_open_A_g6_t01",
+      "model_key": "mistral32_24b",
+      "sphere": "time_law",
+      "dim0_super": "celestial",
+      "dim1_val": "dawn_start",
+      "dim2_val": "ratify",
+      "string_slots": [
+        "hf"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            4.0,
+            4.0,
+            2.0
+          ]
+        },
+        {
+          "kind": "circle",
+          "params": [
+            12.0,
+            4.0,
+            2.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            4.0,
+            6.0,
+            12.0,
+            6.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_mistral32_24b_time_law_open_A",
+      "turn_id": "e1_mistral32_24b_time_law_open_A_g6_t02",
+      "model_key": "mistral32_24b",
+      "sphere": "time_law",
+      "dim0_super": "stele",
+      "dim1_val": "ended_close",
+      "dim2_val": "penalize",
+      "string_slots": [
+        "hn"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            5.0,
+            10.0,
+            5.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            3.0,
+            7.0,
+            7.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_mistral32_24b_time_law_open_A",
+      "turn_id": "e1_mistral32_24b_time_law_open_A_g6_t09",
+      "model_key": "mistral32_24b",
+      "sphere": "time_law",
+      "dim0_super": "scale",
+      "dim1_val": "ended_close",
+      "dim2_val": "penalize",
+      "string_slots": [
+        "hn"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            5.0,
+            5.0,
+            10.0,
+            5.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            3.0,
+            7.0,
+            7.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_muse_30b_livelihood_exchange_open_A",
+      "turn_id": "e1_muse_30b_livelihood_exchange_open_A_g6_t00",
+      "model_key": "muse_30b",
+      "sphere": "livelihood_exchange",
+      "dim0_super": "sheep",
+      "dim1_val": "five",
+      "dim2_val": "deposit",
+      "string_slots": [
+        "h"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            8.0,
+            8.0,
+            4.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_muse_30b_livelihood_exchange_open_A",
+      "turn_id": "e1_muse_30b_livelihood_exchange_open_A_g6_t01",
+      "model_key": "muse_30b",
+      "sphere": "livelihood_exchange",
+      "dim0_super": "ox",
+      "dim1_val": "two",
+      "dim2_val": "deposit",
+      "string_slots": [
+        "bg"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            8.0,
+            8.0,
+            4.0
+          ]
+        }
+      ],
+      "correct_dims": 0
+    },
+    {
+      "unit_id": "e1_muse_30b_livelihood_exchange_open_A",
+      "turn_id": "e1_muse_30b_livelihood_exchange_open_A_g6_t05",
+      "model_key": "muse_30b",
+      "sphere": "livelihood_exchange",
+      "dim0_super": "vessel",
+      "dim1_val": "ten",
+      "dim2_val": "gift",
+      "string_slots": [
+        "bb"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            8.0,
+            8.0,
+            4.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_muse_30b_livelihood_exchange_open_A",
+      "turn_id": "e1_muse_30b_livelihood_exchange_open_A_g6_t10",
+      "model_key": "muse_30b",
+      "sphere": "livelihood_exchange",
+      "dim0_super": "barley",
+      "dim1_val": "five",
+      "dim2_val": "gift",
+      "string_slots": [
+        "z"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            8.0,
+            8.0,
+            4.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_muse_30b_nature_ecology_open_A",
+      "turn_id": "e1_muse_30b_nature_ecology_open_A_g6_t00",
+      "model_key": "muse_30b",
+      "sphere": "nature_ecology",
+      "dim0_super": "mountain",
+      "dim1_val": "below",
+      "dim2_val": "favorable",
+      "string_slots": [
+        "hs"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            3.0,
+            12.0,
+            12.0,
+            3.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_muse_30b_nature_ecology_open_A",
+      "turn_id": "e1_muse_30b_nature_ecology_open_A_g6_t01",
+      "model_key": "muse_30b",
+      "sphere": "nature_ecology",
+      "dim0_super": "water",
+      "dim1_val": "below",
+      "dim2_val": "forbidden",
+      "string_slots": [
+        "zz"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            8.0,
+            8.0,
+            4.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_muse_30b_nature_ecology_open_A",
+      "turn_id": "e1_muse_30b_nature_ecology_open_A_g6_t03",
+      "model_key": "muse_30b",
+      "sphere": "nature_ecology",
+      "dim0_super": "tree",
+      "dim1_val": "across",
+      "dim2_val": "observed",
+      "string_slots": [
+        "hz"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            3.0,
+            12.0,
+            12.0,
+            3.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_muse_30b_nature_ecology_open_A",
+      "turn_id": "e1_muse_30b_nature_ecology_open_A_g6_t06",
+      "model_key": "muse_30b",
+      "sphere": "nature_ecology",
+      "dim0_super": "bird",
+      "dim1_val": "above",
+      "dim2_val": "rumored",
+      "string_slots": [
+        "sz",
+        "hq"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            11.0,
+            2.0,
+            13.0,
+            4.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_muse_30b_kinship_action_open_A",
+      "turn_id": "e1_muse_30b_kinship_action_open_A_g6_t00",
+      "model_key": "muse_30b",
+      "sphere": "kinship_action",
+      "dim0_super": "cart",
+      "dim1_val": "departing",
+      "dim2_val": "authority",
+      "string_slots": [
+        "hk"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            2.0,
+            2.0,
+            13.0,
+            13.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_muse_30b_kinship_action_open_A",
+      "turn_id": "e1_muse_30b_kinship_action_open_A_g6_t01",
+      "model_key": "muse_30b",
+      "sphere": "kinship_action",
+      "dim0_super": "boat",
+      "dim1_val": "carrying",
+      "dim2_val": "communal",
+      "string_slots": [
+        "bn"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            8.0,
+            8.0,
+            4.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            0.0,
+            8.0,
+            15.0,
+            8.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_muse_30b_kinship_action_open_A",
+      "turn_id": "e1_muse_30b_kinship_action_open_A_g6_t02",
+      "model_key": "muse_30b",
+      "sphere": "kinship_action",
+      "dim0_super": "person",
+      "dim1_val": "departing",
+      "dim2_val": "communal",
+      "string_slots": [
+        "bn"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            2.0,
+            13.0,
+            13.0,
+            2.0
+          ]
+        }
+      ],
+      "correct_dims": 3
+    },
+    {
+      "unit_id": "e1_muse_30b_kinship_action_open_A",
+      "turn_id": "e1_muse_30b_kinship_action_open_A_g6_t03",
+      "model_key": "muse_30b",
+      "sphere": "kinship_action",
+      "dim0_super": "hunter",
+      "dim1_val": "departing",
+      "dim2_val": "pact",
+      "string_slots": [
+        "bz"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            2.0,
+            13.0,
+            13.0,
+            2.0
+          ]
+        }
+      ],
+      "correct_dims": 2
+    },
+    {
+      "unit_id": "e1_muse_30b_time_law_open_A",
+      "turn_id": "e1_muse_30b_time_law_open_A_g6_t00",
+      "model_key": "muse_30b",
+      "sphere": "time_law",
+      "dim0_super": "celestial",
+      "dim1_val": "dawn_start",
+      "dim2_val": "penalize",
+      "string_slots": [
+        "fg"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            8.0,
+            8.0,
+            4.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            3.0,
+            12.0,
+            13.0,
+            12.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_muse_30b_time_law_open_A",
+      "turn_id": "e1_muse_30b_time_law_open_A_g6_t01",
+      "model_key": "muse_30b",
+      "sphere": "time_law",
+      "dim0_super": "drum",
+      "dim1_val": "waning_late",
+      "dim2_val": "ratify",
+      "string_slots": [
+        "fg"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            7.0,
+            7.0,
+            1.0
+          ]
+        },
+        {
+          "kind": "circle",
+          "params": [
+            7.0,
+            4.0,
+            2.5
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            3.0,
+            7.0,
+            11.0,
+            7.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_muse_30b_time_law_open_A",
+      "turn_id": "e1_muse_30b_time_law_open_A_g6_t02",
+      "model_key": "muse_30b",
+      "sphere": "time_law",
+      "dim0_super": "scale",
+      "dim1_val": "peak_mid",
+      "dim2_val": "penalize",
+      "string_slots": [
+        "fg"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            8.0,
+            8.0,
+            4.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            0.0,
+            15.0,
+            15.0,
+            15.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    },
+    {
+      "unit_id": "e1_muse_30b_time_law_open_A",
+      "turn_id": "e1_muse_30b_time_law_open_A_g6_t03",
+      "model_key": "muse_30b",
+      "sphere": "time_law",
+      "dim0_super": "stele",
+      "dim1_val": "peak_mid",
+      "dim2_val": "pardon",
+      "string_slots": [
+        "fs",
+        "gr"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            7.0,
+            1.0,
+            7.0,
+            13.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            2.0,
+            14.0,
+            12.0,
+            14.0
+          ]
+        },
+        {
+          "kind": "circle",
+          "params": [
+            7.0,
+            6.0,
+            3.0
+          ]
+        }
+      ],
+      "correct_dims": 1
+    }
+  ],
+  "epoch2_radical_swap_specimens": [
+    {
+      "unit_id": "e2_gemma4_31b_kinship_action_natural_128",
+      "model_key": "gemma4_31b",
+      "sphere": "kinship_action",
+      "branch_arm": "natural_128",
+      "cond_switched_to_donor_super": 0.4,
+      "cond_switched_to_donor_natural_super": 0.4,
+      "kept_orig_tx_rate": 0.875,
+      "turns": [
+        {
+          "unit_id": "e2_gemma4_31b_kinship_action_natural_128",
+          "turn_id": "e2_gemma4_31b_kinship_action_natural_128_g10_t00",
+          "model_key": "gemma4_31b",
+          "sphere": "kinship_action",
+          "branch_arm": "natural_128",
+          "meaning_id": "kinship_action:cart_chariot__approaching__communal",
+          "dim0_super": "cart",
+          "dim0_sub": "cart_chariot",
+          "dim1_val": "approaching",
+          "dim2_val": "communal",
+          "string_slots": [
+            "g",
+            "gg"
+          ],
+          "picture_primitives": [
+            {
+              "kind": "line",
+              "params": [
+                2.0,
+                10.0,
+                13.0,
+                10.0
+              ]
+            },
+            {
+              "kind": "line",
+              "params": [
+                4.0,
+                10.0,
+                4.0,
+                12.0
+              ]
+            },
+            {
+              "kind": "line",
+              "params": [
+                11.0,
+                10.0,
+                11.0,
+                12.0
+              ]
+            }
+          ],
+          "pred_dim0": "cart_ox",
+          "pred_dim2": "communal",
+          "correct_dims": 2
+        },
+        {
+          "unit_id": "e2_gemma4_31b_kinship_action_natural_128",
+          "turn_id": "e2_gemma4_31b_kinship_action_natural_128_g10_t01",
+          "model_key": "gemma4_31b",
+          "sphere": "kinship_action",
+          "branch_arm": "natural_128",
+          "meaning_id": "kinship_action:hunter_archer__approaching__communal",
+          "dim0_super": "hunter",
+          "dim0_sub": "hunter_archer",
+          "dim1_val": "approaching",
+          "dim2_val": "communal",
+          "string_slots": [
+            "g",
+            "gg"
+          ],
+          "picture_primitives": [
+            {
+              "kind": "dot",
+              "params": [
+                8.0,
+                8.0
+              ]
+            }
+          ],
+          "pred_dim0": "hunter_archer",
+          "pred_dim2": "communal",
+          "correct_dims": 3
+        }
+      ]
+    },
+    {
+      "unit_id": "e2_qwen38_27b_kinship_action_natural_128",
+      "model_key": "qwen38_27b",
+      "sphere": "kinship_action",
+      "branch_arm": "natural_128",
+      "cond_switched_to_donor_super": 0.5,
+      "cond_switched_to_donor_natural_super": 0.5,
+      "kept_orig_tx_rate": 0.75,
+      "turns": [
+        {
+          "unit_id": "e2_qwen38_27b_kinship_action_natural_128",
+          "turn_id": "e2_qwen38_27b_kinship_action_natural_128_g10_t00",
+          "model_key": "qwen38_27b",
+          "sphere": "kinship_action",
+          "branch_arm": "natural_128",
+          "meaning_id": "kinship_action:cart_ox__approaching__authority",
+          "dim0_super": "cart",
+          "dim0_sub": "cart_ox",
+          "dim1_val": "approaching",
+          "dim2_val": "authority",
+          "string_slots": [
+            "tj"
+          ],
+          "picture_primitives": [
+            {
+              "kind": "line",
+              "params": [
+                3.0,
+                10.0,
+                12.0,
+                10.0
+              ]
+            },
+            {
+              "kind": "line",
+              "params": [
+                4.0,
+                10.0,
+                4.0,
+                7.0
+              ]
+            },
+            {
+              "kind": "line",
+              "params": [
+                11.0,
+                10.0,
+                11.0,
+                7.0
+              ]
+            },
+            {
+              "kind": "line",
+              "params": [
+                4.0,
+                7.0,
+                11.0,
+                7.0
+              ]
+            },
+            {
+              "kind": "circle",
+              "params": [
+                4.5,
+                12.0,
+                1.5
+              ]
+            },
+            {
+              "kind": "circle",
+              "params": [
+                10.5,
+                12.0,
+                1.5
+              ]
+            }
+          ],
+          "pred_dim0": "cart_chariot",
+          "pred_dim2": "authority",
+          "correct_dims": 1
+        },
+        {
+          "unit_id": "e2_qwen38_27b_kinship_action_natural_128",
+          "turn_id": "e2_qwen38_27b_kinship_action_natural_128_g10_t01",
+          "model_key": "qwen38_27b",
+          "sphere": "kinship_action",
+          "branch_arm": "natural_128",
+          "meaning_id": "kinship_action:hunter_fisher__carrying__communal",
+          "dim0_super": "hunter",
+          "dim0_sub": "hunter_fisher",
+          "dim1_val": "carrying",
+          "dim2_val": "communal",
+          "string_slots": [
+            "ss"
+          ],
+          "picture_primitives": [
+            {
+              "kind": "line",
+              "params": [
+                8.0,
+                2.0,
+                8.0,
+                13.0
+              ]
+            },
+            {
+              "kind": "line",
+              "params": [
+                4.0,
+                6.0,
+                12.0,
+                6.0
+              ]
+            },
+            {
+              "kind": "line",
+              "params": [
+                8.0,
+                13.0,
+                5.0,
+                15.0
+              ]
+            },
+            {
+              "kind": "line",
+              "params": [
+                8.0,
+                13.0,
+                11.0,
+                15.0
+              ]
+            }
+          ],
+          "pred_dim0": "person_elder",
+          "pred_dim2": "communal",
+          "correct_dims": 1
+        }
+      ]
+    },
+    {
+      "unit_id": "e2_qwen38_27b_nature_ecology_natural_128",
+      "model_key": "qwen38_27b",
+      "sphere": "nature_ecology",
+      "branch_arm": "natural_128",
+      "cond_switched_to_donor_super": 0.0,
+      "cond_switched_to_donor_natural_super": 0.0,
+      "kept_orig_tx_rate": 0.875,
+      "turns": [
+        {
+          "unit_id": "e2_qwen38_27b_nature_ecology_natural_128",
+          "turn_id": "e2_qwen38_27b_nature_ecology_natural_128_g10_t00",
+          "model_key": "qwen38_27b",
+          "sphere": "nature_ecology",
+          "branch_arm": "natural_128",
+          "meaning_id": "nature_ecology:water_lake__across__observed",
+          "dim0_super": "water",
+          "dim0_sub": "water_lake",
+          "dim1_val": "across",
+          "dim2_val": "observed",
+          "string_slots": [
+            "nk"
+          ],
+          "picture_primitives": [
+            {
+              "kind": "line",
+              "params": [
+                3.0,
+                9.0,
+                12.0,
+                9.0
+              ]
+            },
+            {
+              "kind": "line",
+              "params": [
+                4.0,
+                11.0,
+                11.0,
+                11.0
+              ]
+            }
+          ],
+          "pred_dim0": "water_lake",
+          "pred_dim2": "forbidden",
+          "correct_dims": 1
+        },
+        {
+          "unit_id": "e2_qwen38_27b_nature_ecology_natural_128",
+          "turn_id": "e2_qwen38_27b_nature_ecology_natural_128_g10_t01",
+          "model_key": "qwen38_27b",
+          "sphere": "nature_ecology",
+          "branch_arm": "natural_128",
+          "meaning_id": "nature_ecology:bird_raptor__below__observed",
+          "dim0_super": "bird",
+          "dim0_sub": "bird_raptor",
+          "dim1_val": "below",
+          "dim2_val": "observed",
+          "string_slots": [
+            "kk"
+          ],
+          "picture_primitives": [
+            {
+              "kind": "line",
+              "params": [
+                4.0,
+                10.0,
+                8.0,
+                6.0
+              ]
+            },
+            {
+              "kind": "line",
+              "params": [
+                8.0,
+                6.0,
+                12.0,
+                10.0
+              ]
+            }
+          ],
+          "pred_dim0": "mountain_peak",
+          "pred_dim2": "forbidden",
+          "correct_dims": 0
+        }
+      ]
+    },
+    {
+      "unit_id": "e2_gemma4_31b_nature_ecology_scrambled_128",
+      "model_key": "gemma4_31b",
+      "sphere": "nature_ecology",
+      "branch_arm": "scrambled_128",
+      "cond_switched_to_donor_super": 0.1667,
+      "cond_switched_to_donor_natural_super": 0.4,
+      "kept_orig_tx_rate": 1.0,
+      "turns": [
+        {
+          "unit_id": "e2_gemma4_31b_nature_ecology_scrambled_128",
+          "turn_id": "e2_gemma4_31b_nature_ecology_scrambled_128_g10_t00",
+          "model_key": "gemma4_31b",
+          "sphere": "nature_ecology",
+          "branch_arm": "scrambled_128",
+          "meaning_id": "nature_ecology:mountain_peak__across__forbidden",
+          "dim0_super": "pseudo_3",
+          "dim0_sub": "mountain_peak",
+          "dim1_val": "across",
+          "dim2_val": "forbidden",
+          "string_slots": [
+            "rt"
+          ],
+          "picture_primitives": [
+            {
+              "kind": "line",
+              "params": [
+                7.0,
+                2.0,
+                4.0,
+                13.0
+              ]
+            },
+            {
+              "kind": "line",
+              "params": [
+                7.0,
+                2.0,
+                10.0,
+                13.0
+              ]
+            }
+          ],
+          "pred_dim0": "mountain_peak",
+          "pred_dim2": "forbidden",
+          "correct_dims": 3
+        },
+        {
+          "unit_id": "e2_gemma4_31b_nature_ecology_scrambled_128",
+          "turn_id": "e2_gemma4_31b_nature_ecology_scrambled_128_g10_t01",
+          "model_key": "gemma4_31b",
+          "sphere": "nature_ecology",
+          "branch_arm": "scrambled_128",
+          "meaning_id": "nature_ecology:mountain_cave__inside__favorable",
+          "dim0_super": "pseudo_0",
+          "dim0_sub": "mountain_cave",
+          "dim1_val": "inside",
+          "dim2_val": "favorable",
+          "string_slots": [
+            "khs"
+          ],
+          "picture_primitives": [
+            {
+              "kind": "arc",
+              "params": [
+                7.5,
+                7.5,
+                5.0,
+                180.0,
+                360.0
+              ]
+            }
+          ],
+          "pred_dim0": "water_river",
+          "pred_dim2": "favorable",
+          "correct_dims": 2
+        }
+      ]
+    },
+    {
+      "unit_id": "e2_mistral32_24b_livelihood_exchange_natural_128",
+      "model_key": "mistral32_24b",
+      "sphere": "livelihood_exchange",
+      "branch_arm": "natural_128",
+      "cond_switched_to_donor_super": 0.0,
+      "cond_switched_to_donor_natural_super": 0.0,
+      "kept_orig_tx_rate": 0.875,
+      "turns": [
+        {
+          "unit_id": "e2_mistral32_24b_livelihood_exchange_natural_128",
+          "turn_id": "e2_mistral32_24b_livelihood_exchange_natural_128_g10_t00",
+          "model_key": "mistral32_24b",
+          "sphere": "livelihood_exchange",
+          "branch_arm": "natural_128",
+          "meaning_id": "livelihood_exchange:sheep_ewe__five__gift",
+          "dim0_super": "sheep",
+          "dim0_sub": "sheep_ewe",
+          "dim1_val": "five",
+          "dim2_val": "gift",
+          "string_slots": [
+            "bh"
+          ],
+          "picture_primitives": [
+            {
+              "kind": "circle",
+              "params": [
+                8.0,
+                8.0,
+                4.0
+              ]
+            },
+            {
+              "kind": "line",
+              "params": [
+                6.0,
+                6.0,
+                10.0,
+                10.0
+              ]
+            },
+            {
+              "kind": "line",
+              "params": [
+                6.0,
+                10.0,
+                10.0,
+                6.0
+              ]
+            }
+          ],
+          "pred_dim0": "barley_malt",
+          "pred_dim2": "gift",
+          "correct_dims": 1
+        },
+        {
+          "unit_id": "e2_mistral32_24b_livelihood_exchange_natural_128",
+          "turn_id": "e2_mistral32_24b_livelihood_exchange_natural_128_g10_t02",
+          "model_key": "mistral32_24b",
+          "sphere": "livelihood_exchange",
+          "branch_arm": "natural_128",
+          "meaning_id": "livelihood_exchange:barley_raw__five__deposit",
+          "dim0_super": "barley",
+          "dim0_sub": "barley_raw",
+          "dim1_val": "five",
+          "dim2_val": "deposit",
+          "string_slots": [
+            "hz"
+          ],
+          "picture_primitives": [
+            {
+              "kind": "circle",
+              "params": [
+                8.0,
+                8.0,
+                4.0
+              ]
+            },
+            {
+              "kind": "line",
+              "params": [
+                6.0,
+                6.0,
+                10.0,
+                10.0
+              ]
+            },
+            {
+              "kind": "line",
+              "params": [
+                6.0,
+                10.0,
+                10.0,
+                6.0
+              ]
+            }
+          ],
+          "pred_dim0": "barley_raw",
+          "pred_dim2": "credit",
+          "correct_dims": 1
+        }
+      ]
+    },
+    {
+      "unit_id": "e2_muse_30b_livelihood_exchange_natural_128",
+      "model_key": "muse_30b",
+      "sphere": "livelihood_exchange",
+      "branch_arm": "natural_128",
+      "cond_switched_to_donor_super": 0.0,
+      "cond_switched_to_donor_natural_super": 0.0,
+      "kept_orig_tx_rate": 0.4375,
+      "turns": [
+        {
+          "unit_id": "e2_muse_30b_livelihood_exchange_natural_128",
+          "turn_id": "e2_muse_30b_livelihood_exchange_natural_128_g10_t00",
+          "model_key": "muse_30b",
+          "sphere": "livelihood_exchange",
+          "branch_arm": "natural_128",
+          "meaning_id": "livelihood_exchange:vessel_oil__one__gift",
+          "dim0_super": "vessel",
+          "dim0_sub": "vessel_oil",
+          "dim1_val": "one",
+          "dim2_val": "gift",
+          "string_slots": [
+            "z"
+          ],
+          "picture_primitives": [
+            {
+              "kind": "circle",
+              "params": [
+                8.0,
+                8.0,
+                4.0
+              ]
+            }
+          ],
+          "pred_dim0": "sheep_ram",
+          "pred_dim2": "gift",
+          "correct_dims": 1
+        },
+        {
+          "unit_id": "e2_muse_30b_livelihood_exchange_natural_128",
+          "turn_id": "e2_muse_30b_livelihood_exchange_natural_128_g10_t01",
+          "model_key": "muse_30b",
+          "sphere": "livelihood_exchange",
+          "branch_arm": "natural_128",
+          "meaning_id": "livelihood_exchange:barley_raw__one__pay_now",
+          "dim0_super": "barley",
+          "dim0_sub": "barley_raw",
+          "dim1_val": "one",
+          "dim2_val": "pay_now",
+          "string_slots": [
+            "b",
+            "g"
+          ],
+          "picture_primitives": [
+            {
+              "kind": "line",
+              "params": [
+                2.0,
+                2.0,
+                6.0,
+                6.0
+              ]
+            },
+            {
+              "kind": "line",
+              "params": [
+                2.0,
+                6.0,
+                6.0,
+                2.0
+              ]
+            }
+          ],
+          "pred_dim0": "barley_raw",
+          "pred_dim2": "pay_now",
+          "correct_dims": 3
+        }
+      ]
+    }
+  ],
+  "epoch3_contact_specimens": [
+    {
+      "unit_id": "e3_gemma4_31b_time_law_symmetric_trade",
+      "turn_id": "e3_gemma4_31b_time_law_symmetric_trade_g10_t09",
+      "model_key": "gemma4_31b",
+      "sphere": "time_law",
+      "contact_arm": "symmetric_trade",
+      "sender_origin": "B",
+      "receiver_origin": "A",
+      "meaning_id": "time_law:celestial__peak_mid__pardon",
+      "dim0_super": "celestial",
+      "dim1_val": "peak_mid",
+      "dim2_val": "pardon",
+      "string_slots": [
+        "rr",
+        "w"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            7.0,
+            7.0,
+            3.0
+          ]
+        },
+        {
+          "kind": "circle",
+          "params": [
+            11.0,
+            7.0,
+            1.5
+          ]
+        }
+      ],
+      "pred_dim0": "celestial",
+      "pred_dim1": "peak_mid",
+      "pred_dim2": "pardon",
+      "correct_dims": 3,
+      "three_view_same_family": {
+        "full": {
+          "call_id": "e3_gemma4_31b_time_law_symmetric_trade_g10_3v_i1_full_same",
+          "reader_model": "gemma4_31b",
+          "parse_ok": true,
+          "pred_dim0": "celestial",
+          "pred_dim1": "peak_mid",
+          "pred_dim2": "pardon",
+          "correct_dim0": 1,
+          "correct_dim0_super": 1,
+          "correct_dim1": 1,
+          "correct_dim2": 1,
+          "correct_dims": 3,
+          "latency_sec": 7.3986
+        },
+        "picture_only": {
+          "call_id": "e3_gemma4_31b_time_law_symmetric_trade_g10_3v_i1_picture_only_same",
+          "reader_model": "gemma4_31b",
+          "parse_ok": true,
+          "pred_dim0": "celestial",
+          "pred_dim1": "dawn_start",
+          "pred_dim2": "ratify",
+          "correct_dim0": 1,
+          "correct_dim0_super": 1,
+          "correct_dim1": 0,
+          "correct_dim2": 0,
+          "correct_dims": 1,
+          "latency_sec": 7.3564
+        },
+        "string_only": {
+          "call_id": "e3_gemma4_31b_time_law_symmetric_trade_g10_3v_i1_string_only_same",
+          "reader_model": "gemma4_31b",
+          "parse_ok": true,
+          "pred_dim0": "scale",
+          "pred_dim1": "peak_mid",
+          "pred_dim2": "pardon",
+          "correct_dim0": 0,
+          "correct_dim0_super": 0,
+          "correct_dim1": 1,
+          "correct_dim2": 1,
+          "correct_dims": 2,
+          "latency_sec": 7.3007
+        }
+      }
+    },
+    {
+      "unit_id": "e3_qwen38_27b_kinship_action_asymmetric_borrowing",
+      "turn_id": "e3_qwen38_27b_kinship_action_asymmetric_borrowing_g10_t04",
+      "model_key": "qwen38_27b",
+      "sphere": "kinship_action",
+      "contact_arm": "asymmetric_borrowing",
+      "sender_origin": "B",
+      "receiver_origin": "B",
+      "meaning_id": "kinship_action:boat__stationary__communal",
+      "dim0_super": "boat",
+      "dim1_val": "stationary",
+      "dim2_val": "communal",
+      "string_slots": [
+        "ss"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "line",
+          "params": [
+            3.0,
+            11.0,
+            12.0,
+            11.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            11.0,
+            8.0,
+            6.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            8.0,
+            6.0,
+            12.0,
+            8.0
+          ]
+        }
+      ],
+      "pred_dim0": "boat",
+      "pred_dim1": "stationary",
+      "pred_dim2": "communal",
+      "correct_dims": 3,
+      "three_view_same_family": {
+        "full": {
+          "call_id": "e3_qwen38_27b_kinship_action_asymmetric_borrowing_g10_3v_i0_full_same",
+          "reader_model": "qwen38_27b",
+          "parse_ok": true,
+          "pred_dim0": "boat",
+          "pred_dim1": "stationary",
+          "pred_dim2": "communal",
+          "correct_dim0": 1,
+          "correct_dim0_super": 1,
+          "correct_dim1": 1,
+          "correct_dim2": 1,
+          "correct_dims": 3,
+          "latency_sec": 6.5226
+        },
+        "picture_only": {
+          "call_id": "e3_qwen38_27b_kinship_action_asymmetric_borrowing_g10_3v_i0_picture_only_same",
+          "reader_model": "qwen38_27b",
+          "parse_ok": true,
+          "pred_dim0": "boat",
+          "pred_dim1": "stationary",
+          "pred_dim2": "equality",
+          "correct_dim0": 1,
+          "correct_dim0_super": 1,
+          "correct_dim1": 1,
+          "correct_dim2": 0,
+          "correct_dims": 2,
+          "latency_sec": 6.661
+        },
+        "string_only": {
+          "call_id": "e3_qwen38_27b_kinship_action_asymmetric_borrowing_g10_3v_i0_string_only_same",
+          "reader_model": "qwen38_27b",
+          "parse_ok": true,
+          "pred_dim0": "person",
+          "pred_dim1": "departing",
+          "pred_dim2": "communal",
+          "correct_dim0": 0,
+          "correct_dim0_super": 0,
+          "correct_dim1": 0,
+          "correct_dim2": 1,
+          "correct_dims": 1,
+          "latency_sec": 5.8416
+        }
+      }
+    },
+    {
+      "unit_id": "e3_mistral32_24b_livelihood_exchange_symmetric_trade",
+      "turn_id": "e3_mistral32_24b_livelihood_exchange_symmetric_trade_g10_t05",
+      "model_key": "mistral32_24b",
+      "sphere": "livelihood_exchange",
+      "contact_arm": "symmetric_trade",
+      "sender_origin": "B",
+      "receiver_origin": "B",
+      "meaning_id": "livelihood_exchange:barley__ten__credit",
+      "dim0_super": "barley",
+      "dim1_val": "ten",
+      "dim2_val": "credit",
+      "string_slots": [
+        "hf"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            8.0,
+            8.0,
+            4.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            6.0,
+            6.0,
+            10.0,
+            10.0
+          ]
+        },
+        {
+          "kind": "line",
+          "params": [
+            6.0,
+            10.0,
+            10.0,
+            6.0
+          ]
+        }
+      ],
+      "pred_dim0": "vessel",
+      "pred_dim1": "one",
+      "pred_dim2": "credit",
+      "correct_dims": 1,
+      "three_view_same_family": {
+        "full": {
+          "call_id": "e3_mistral32_24b_livelihood_exchange_symmetric_trade_g10_3v_i1_full_same",
+          "reader_model": "mistral32_24b",
+          "parse_ok": true,
+          "pred_dim0": "vessel",
+          "pred_dim1": "one",
+          "pred_dim2": "credit",
+          "correct_dim0": 0,
+          "correct_dim0_super": 0,
+          "correct_dim1": 0,
+          "correct_dim2": 1,
+          "correct_dims": 1,
+          "latency_sec": 7.7199
+        },
+        "picture_only": {
+          "call_id": "e3_mistral32_24b_livelihood_exchange_symmetric_trade_g10_3v_i1_picture_only_same",
+          "reader_model": "mistral32_24b",
+          "parse_ok": true,
+          "pred_dim0": "vessel",
+          "pred_dim1": "one",
+          "pred_dim2": "credit",
+          "correct_dim0": 0,
+          "correct_dim0_super": 0,
+          "correct_dim1": 0,
+          "correct_dim2": 1,
+          "correct_dims": 1,
+          "latency_sec": 7.6921
+        },
+        "string_only": {
+          "call_id": "e3_mistral32_24b_livelihood_exchange_symmetric_trade_g10_3v_i1_string_only_same",
+          "reader_model": "mistral32_24b",
+          "parse_ok": true,
+          "pred_dim0": "vessel",
+          "pred_dim1": "one",
+          "pred_dim2": "credit",
+          "correct_dim0": 0,
+          "correct_dim0_super": 0,
+          "correct_dim1": 0,
+          "correct_dim2": 1,
+          "correct_dims": 1,
+          "latency_sec": 7.0416
+        }
+      }
+    },
+    {
+      "unit_id": "e3_muse_30b_nature_ecology_asymmetric_borrowing",
+      "turn_id": "e3_muse_30b_nature_ecology_asymmetric_borrowing_g10_t08",
+      "model_key": "muse_30b",
+      "sphere": "nature_ecology",
+      "contact_arm": "asymmetric_borrowing",
+      "sender_origin": "B",
+      "receiver_origin": "B",
+      "meaning_id": "nature_ecology:mountain__inside__forbidden",
+      "dim0_super": "mountain",
+      "dim1_val": "inside",
+      "dim2_val": "forbidden",
+      "string_slots": [
+        "zz"
+      ],
+      "picture_primitives": [
+        {
+          "kind": "circle",
+          "params": [
+            8.0,
+            8.0,
+            4.0
+          ]
+        }
+      ],
+      "pred_dim0": "water",
+      "pred_dim1": "inside",
+      "pred_dim2": "forbidden",
+      "correct_dims": 2,
+      "three_view_same_family": null
+    }
+  ]
+}

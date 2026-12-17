@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+apple_vision_ocr_helper
+models/
+results/
+logs/
+.external_gpu_lock
+MODEL_RUN_LOCK.md
+.mistral_clean_view/
+manuscript/

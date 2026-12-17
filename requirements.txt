@@ -1,0 +1,7 @@
+numpy>=1.26.0
+scipy>=1.11.0
+pillow>=10.0.0
+opencv-python-headless>=4.8.0
+mlx>=0.22.0; sys_platform == "darwin"
+mlx-vlm>=0.1.18; sys_platform == "darwin"
+huggingface-hub>=0.25.0

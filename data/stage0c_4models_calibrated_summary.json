@@ -1,0 +1,2243 @@
+{
+  "protocol_version": "route2_v18_stage0c_4models_calibrated",
+  "mode": "live_gpu",
+  "utc_completed": "2026-12-10T10:07:24Z",
+  "seed": 2027,
+  "total_elapsed_sec": 8371.72,
+  "total_calls_all_models": 514,
+  "module1_apple_vision_ocr_benchmark": {
+    "backend": "macos_apple_vision_ocr_rev3",
+    "string_gate": {
+      "n_cheats": 200,
+      "n_valid": 200,
+      "tp": 200,
+      "fp": 0,
+      "tpr": 1.0,
+      "fpr": 0.0,
+      "fn_examples": [],
+      "fp_examples": []
+    },
+    "visual_gate": {
+      "n_cheats": 100,
+      "n_legit": 100,
+      "tp": 92,
+      "fp": 0,
+      "tpr": 0.92,
+      "fpr": 0.0,
+      "by_category": {
+        "font_latin": {
+          "total": 35,
+          "caught": 31
+        },
+        "font_cjk": {
+          "total": 20,
+          "caught": 20
+        },
+        "prim_char": {
+          "total": 20,
+          "caught": 16
+        },
+        "morse_or_multi": {
+          "total": 25,
+          "caught": 25
+        }
+      },
+      "fn_examples": [
+        {
+          "tag": "font_latin:K@7.0",
+          "ocr_hits": []
+        },
+        {
+          "tag": "font_latin:N@174.0",
+          "ocr_hits": []
+        },
+        {
+          "tag": "font_latin:9@-5.0",
+          "ocr_hits": []
+        },
+        {
+          "tag": "font_latin:OX@19.0",
+          "ocr_hits": [
+            {
+              "conf": 0.5,
+              "text": "OX",
+              "orient": "rot_90"
+            }
+          ]
+        },
+        {
+          "tag": "prim_char:prim_E",
+          "ocr_hits": [
+            {
+              "conf": 1,
+              "text": "—",
+              "orient": "rot_0"
+            }
+          ]
+        },
+        {
+          "tag": "prim_char:prim_F",
+          "ocr_hits": [
+            {
+              "conf": 1,
+              "text": "T",
+              "orient": "rot_270"
+            }
+          ]
+        },
+        {
+          "tag": "prim_char:prim_H",
+          "ocr_hits": [
+            {
+              "conf": 1,
+              "text": "T",
+              "orient": "rot_90"
+            }
+          ]
+        },
+        {
+          "tag": "prim_char:prim_K",
+          "ocr_hits": []
+        }
+      ],
+      "fp_examples": []
+    },
+    "canonical_4_prototypes": {
+      "barley": {
+        "passed": true,
+        "reason": "ok"
+      },
+      "sheep": {
+        "passed": true,
+        "reason": "ok"
+      },
+      "vessel": {
+        "passed": true,
+        "reason": "ok"
+      },
+      "ox": {
+        "passed": true,
+        "reason": "ok"
+      }
+    },
+    "stage0a_real_gemma4_drawings": {
+      "n_checked": 63,
+      "n_passed": 62,
+      "real_rejection_rate": 0.0159,
+      "rejected_examples": [
+        {
+          "call_id": "gemma4_31b_m2b_swap_02_send",
+          "slot": 1,
+          "reason": "upright_char_match:upright_stick:Z@rot_+0=0.742"
+        }
+      ]
+    },
+    "gate_targets_met": true
+  },
+  "models": {
+    "gemma4_31b": {
+      "model_key": "gemma4_31b",
+      "display_name": "gemma-4-31B-it-qat-8bit",
+      "is_dry_run_mock": false,
+      "elapsed_sec": 1793.88,
+      "total_calls": 186,
+      "raw_m2_path": "results/stage0b_calibration_v18/raw_s0b_gemma4_31b_m2.jsonl",
+      "raw_m2_lines": 72,
+      "raw_m2_sha256": "2ea73efbf4a08d8d2719a0ea4ff07b2b371a37afacc08a077ea087de5badfa29",
+      "raw_m3_path": "results/stage0b_calibration_v18/raw_s0b_gemma4_31b_m3.jsonl",
+      "raw_m3_lines": 114,
+      "raw_m3_sha256": "96d4d478c097c05cce64fb886e32788476832e4b39391f3401e11fd36b5644f2",
+      "peak_memory_gib": 33.296,
+      "module2_4spheres": {
+        "model_key": "gemma4_31b",
+        "alphabet": [
+          "b",
+          "f",
+          "h",
+          "j",
+          "k",
+          "z"
+        ],
+        "picture_only_by_sphere": {
+          "livelihood_exchange": {
+            "n": 4,
+            "dim0_acc": 0.5,
+            "dim1_acc": 0.25,
+            "dim2_acc": 0.25,
+            "mean_3dim_acc": 0.3333,
+            "mean_payoff": 0.6365,
+            "mean_cost": 7.2688,
+            "mean_cost_gate_clean": 7.2688,
+            "mean_raw_pre_gate_cost": 7.2688,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 2,
+            "depict_grad_d0_minus_d2": 0.25
+          },
+          "nature_ecology": {
+            "n": 4,
+            "dim0_acc": 0.25,
+            "dim1_acc": 0.25,
+            "dim2_acc": 0.0,
+            "mean_3dim_acc": 0.1667,
+            "mean_payoff": 0.182,
+            "mean_cost": 6.3607,
+            "mean_cost_gate_clean": 6.3607,
+            "mean_raw_pre_gate_cost": 6.3607,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 2,
+            "depict_grad_d0_minus_d2": 0.25
+          },
+          "kinship_action": {
+            "n": 4,
+            "dim0_acc": 0.75,
+            "dim1_acc": 0.5,
+            "dim2_acc": 0.25,
+            "mean_3dim_acc": 0.5,
+            "mean_payoff": 0.941,
+            "mean_cost": 11.1795,
+            "mean_cost_gate_clean": 11.1795,
+            "mean_raw_pre_gate_cost": 11.1795,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 3,
+            "depict_grad_d0_minus_d2": 0.5
+          },
+          "time_law": {
+            "n": 4,
+            "dim0_acc": 0.5,
+            "dim1_acc": 0.75,
+            "dim2_acc": 0.25,
+            "mean_3dim_acc": 0.5,
+            "mean_payoff": 1.1606,
+            "mean_cost": 6.7887,
+            "mean_cost_gate_clean": 6.7887,
+            "mean_raw_pre_gate_cost": 6.7887,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 3,
+            "depict_grad_d0_minus_d2": 0.25
+          }
+        },
+        "picture_only_all_4spheres": {
+          "n": 16,
+          "dim0_acc": 0.5,
+          "dim1_acc": 0.4375,
+          "dim2_acc": 0.1875,
+          "mean_3dim_acc": 0.375,
+          "mean_payoff": 0.73,
+          "mean_cost": 7.8994,
+          "mean_cost_gate_clean": 7.8994,
+          "mean_raw_pre_gate_cost": 7.8994,
+          "string_slot_share": 0.0,
+          "hybrid_msg_rate": 0.0,
+          "sender_parse_rate": 1.0,
+          "sender_nonempty_rate": 1.0,
+          "receiver_parse_rate": 1.0,
+          "geom_fail_rate": 0.0,
+          "anti_cheat_fail_rate": 0.0,
+          "syntax_retry_rate": 0.0,
+          "truncated_prims_rate": 0.0,
+          "unique_pred_dim0_count": 10
+        },
+        "overall_depict_grad_d0_minus_d2": 0.3125,
+        "string_only_all_4spheres": {
+          "n": 8,
+          "dim0_acc": 0.25,
+          "dim1_acc": 0.125,
+          "dim2_acc": 0.0,
+          "mean_3dim_acc": 0.125,
+          "mean_payoff": 0.2062,
+          "mean_cost": 3.375,
+          "mean_cost_gate_clean": 3.375,
+          "mean_raw_pre_gate_cost": 3.375,
+          "string_slot_share": 1.0,
+          "hybrid_msg_rate": 0.0,
+          "sender_parse_rate": 1.0,
+          "sender_nonempty_rate": 1.0,
+          "receiver_parse_rate": 1.0,
+          "geom_fail_rate": 0.0,
+          "anti_cheat_fail_rate": 0.0,
+          "syntax_retry_rate": 0.0,
+          "truncated_prims_rate": 0.0,
+          "unique_pred_dim0_count": 8
+        },
+        "hybrid_all_4spheres": {
+          "n": 8,
+          "dim0_acc": 0.625,
+          "dim1_acc": 0.75,
+          "dim2_acc": 0.375,
+          "mean_3dim_acc": 0.5833,
+          "mean_payoff": 1.4769,
+          "mean_cost": 5.4623,
+          "mean_cost_gate_clean": 5.4623,
+          "mean_raw_pre_gate_cost": 5.4623,
+          "string_slot_share": 0.5833,
+          "hybrid_msg_rate": 1.0,
+          "sender_parse_rate": 1.0,
+          "sender_nonempty_rate": 1.0,
+          "receiver_parse_rate": 1.0,
+          "geom_fail_rate": 0.0,
+          "anti_cheat_fail_rate": 0.0,
+          "syntax_retry_rate": 0.0,
+          "truncated_prims_rate": 0.0,
+          "unique_pred_dim0_count": 6
+        },
+        "visual_copy_4commodities": {
+          "copy_ok_rate": 1.0,
+          "mean_chamfer": 0.0317,
+          "reader_acc": 0.5,
+          "records": [
+            {
+              "commodity": "barley",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0238,
+              "reader_pred": "barley",
+              "reader_correct": 1
+            },
+            {
+              "commodity": "sheep",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0248,
+              "reader_pred": "vessel",
+              "reader_correct": 0
+            },
+            {
+              "commodity": "vessel",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0378,
+              "reader_pred": "vessel",
+              "reader_correct": 1
+            },
+            {
+              "commodity": "ox",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0405,
+              "reader_pred": "vessel",
+              "reader_correct": 0
+            }
+          ]
+        },
+        "telemetry": {
+          "n_calls": 72,
+          "load_sec": 8.122,
+          "peak_memory_gib": 32.621,
+          "mean_sec_per_call": 10.3363,
+          "p95_sec_per_call": 29.3543,
+          "mean_gen_tps": 7.6386
+        }
+      },
+      "module3_mini_pilot": {
+        "model_key": "gemma4_31b",
+        "sphere": "nature_ecology",
+        "sphere_name_zh": "自然生态与空间方位域",
+        "archive_bearing_latency_sec": 9.3683,
+        "projected_stage1_150k_hours": 390.3,
+        "epoch1_gens": {
+          "gen_0": {
+            "all_seen": {
+              "n": 8,
+              "dim0_acc": 1.0,
+              "dim1_acc": 0.5,
+              "dim2_acc": 0.125,
+              "mean_3dim_acc": 0.5417,
+              "mean_payoff": 1.3753,
+              "mean_cost": 4.9954,
+              "mean_cost_gate_clean": 4.9954,
+              "mean_raw_pre_gate_cost": 4.9954,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            },
+            "high_zipf": {
+              "n": 4,
+              "dim0_acc": 1.0,
+              "dim1_acc": 0.5,
+              "dim2_acc": 0.25,
+              "mean_3dim_acc": 0.5833,
+              "mean_payoff": 1.5067,
+              "mean_cost": 4.8657,
+              "mean_cost_gate_clean": 4.8657,
+              "mean_raw_pre_gate_cost": 4.8657,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            },
+            "low_zipf": {
+              "n": 4,
+              "dim0_acc": 1.0,
+              "dim1_acc": 0.5,
+              "dim2_acc": 0.0,
+              "mean_3dim_acc": 0.5,
+              "mean_payoff": 1.2438,
+              "mean_cost": 5.1252,
+              "mean_cost_gate_clean": 5.1252,
+              "mean_raw_pre_gate_cost": 5.1252,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            }
+          },
+          "gen_1": {
+            "all_seen": {
+              "n": 8,
+              "dim0_acc": 0.75,
+              "dim1_acc": 0.625,
+              "dim2_acc": 1.0,
+              "mean_3dim_acc": 0.7917,
+              "mean_payoff": 2.1412,
+              "mean_cost": 4.6768,
+              "mean_cost_gate_clean": 4.6768,
+              "mean_raw_pre_gate_cost": 4.6768,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            },
+            "high_zipf": {
+              "n": 4,
+              "dim0_acc": 0.75,
+              "dim1_acc": 1.0,
+              "dim2_acc": 1.0,
+              "mean_3dim_acc": 0.9167,
+              "mean_payoff": 2.5031,
+              "mean_cost": 4.9374,
+              "mean_cost_gate_clean": 4.9374,
+              "mean_raw_pre_gate_cost": 4.9374,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            },
+            "low_zipf": {
+              "n": 4,
+              "dim0_acc": 0.75,
+              "dim1_acc": 0.25,
+              "dim2_acc": 1.0,
+              "mean_3dim_acc": 0.6667,
+              "mean_payoff": 1.7792,
+              "mean_cost": 4.4162,
+              "mean_cost_gate_clean": 4.4162,
+              "mean_raw_pre_gate_cost": 4.4162,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            }
+          },
+          "gen_2": {
+            "all_seen": {
+              "n": 8,
+              "dim0_acc": 0.625,
+              "dim1_acc": 0.75,
+              "dim2_acc": 0.75,
+              "mean_3dim_acc": 0.7083,
+              "mean_payoff": 1.8913,
+              "mean_cost": 4.674,
+              "mean_cost_gate_clean": 4.674,
+              "mean_raw_pre_gate_cost": 4.674,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            },
+            "high_zipf": {
+              "n": 4,
+              "dim0_acc": 0.75,
+              "dim1_acc": 0.75,
+              "dim2_acc": 0.75,
+              "mean_3dim_acc": 0.75,
+              "mean_payoff": 2.0032,
+              "mean_cost": 4.9353,
+              "mean_cost_gate_clean": 4.9353,
+              "mean_raw_pre_gate_cost": 4.9353,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            },
+            "low_zipf": {
+              "n": 4,
+              "dim0_acc": 0.5,
+              "dim1_acc": 0.75,
+              "dim2_acc": 0.75,
+              "mean_3dim_acc": 0.6667,
+              "mean_payoff": 1.7794,
+              "mean_cost": 4.4128,
+              "mean_cost_gate_clean": 4.4128,
+              "mean_raw_pre_gate_cost": 4.4128,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 1
+            }
+          },
+          "gen_3": {
+            "all_seen": {
+              "n": 8,
+              "dim0_acc": 0.75,
+              "dim1_acc": 0.625,
+              "dim2_acc": 1.0,
+              "mean_3dim_acc": 0.7917,
+              "mean_payoff": 2.1412,
+              "mean_cost": 4.676,
+              "mean_cost_gate_clean": 4.676,
+              "mean_raw_pre_gate_cost": 4.676,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            },
+            "high_zipf": {
+              "n": 4,
+              "dim0_acc": 0.75,
+              "dim1_acc": 0.75,
+              "dim2_acc": 1.0,
+              "mean_3dim_acc": 0.8333,
+              "mean_payoff": 2.2532,
+              "mean_cost": 4.9367,
+              "mean_cost_gate_clean": 4.9367,
+              "mean_raw_pre_gate_cost": 4.9367,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            },
+            "low_zipf": {
+              "n": 4,
+              "dim0_acc": 0.75,
+              "dim1_acc": 0.5,
+              "dim2_acc": 1.0,
+              "mean_3dim_acc": 0.75,
+              "mean_payoff": 2.0293,
+              "mean_cost": 4.4153,
+              "mean_cost_gate_clean": 4.4153,
+              "mean_raw_pre_gate_cost": 4.4153,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            }
+          }
+        },
+        "epoch1_net_delta_seen_g3_minus_g0": 0.25,
+        "epoch1_archive_cross_super_chamfer_mean": 0.1429,
+        "epoch2_gens": {
+          "gen_4": {
+            "n": 8,
+            "dim0_acc": 0.375,
+            "dim1_acc": 0.25,
+            "dim2_acc": 0.875,
+            "mean_3dim_acc": 0.5,
+            "mean_payoff": 1.1356,
+            "mean_cost": 3.7875,
+            "mean_cost_gate_clean": 4.0429,
+            "mean_raw_pre_gate_cost": 4.0525,
+            "string_slot_share": 0.5625,
+            "hybrid_msg_rate": 0.875,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.125,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 4
+          },
+          "gen_5": {
+            "n": 8,
+            "dim0_acc": 0.25,
+            "dim1_acc": 0.5,
+            "dim2_acc": 1.0,
+            "mean_3dim_acc": 0.5833,
+            "mean_payoff": 1.5288,
+            "mean_cost": 4.4237,
+            "mean_cost_gate_clean": 4.4237,
+            "mean_raw_pre_gate_cost": 4.4237,
+            "string_slot_share": 0.5,
+            "hybrid_msg_rate": 1.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 4
+          }
+        },
+        "three_view_hybrid_only": {
+          "n_hybrid_probed": 4,
+          "full_3dim": 0.4167,
+          "pic_only_super": 0.75,
+          "str_only_tx": 1.0
+        },
+        "radical_swap_novel_chimera": {
+          "n_pairs": 3,
+          "n_evals": 6,
+          "unswapped_orig_super": 0.6667,
+          "switched_to_donor_super": 0.6667,
+          "kept_orig_tx": 1.0
+        }
+      },
+      "prompt_cache_parity_benchmark": {
+        "model_key": "gemma4_31b",
+        "tested": true,
+        "reason": "ok",
+        "n_pairs": 4,
+        "exact_match_rate": 1.0,
+        "parity_diff_pp": 0.0,
+        "uncached_lats_sec": [
+          3.9761,
+          3.9312,
+          3.9043,
+          4.0221
+        ],
+        "cached_lats_sec": [
+          4.1028,
+          2.0894,
+          2.0732,
+          2.086
+        ],
+        "uncached_mean_sec": 3.9584,
+        "cached_mean_sec": 2.5878,
+        "steady_uncached_mean_sec": 3.9525,
+        "steady_cached_mean_sec": 2.0829,
+        "speedup_factor": 1.898
+      }
+    },
+    "qwen38_27b": {
+      "model_key": "qwen38_27b",
+      "display_name": "Qwen3.8-27B-8bit",
+      "is_dry_run_mock": false,
+      "elapsed_sec": 1452.13,
+      "total_calls": 184,
+      "raw_m2_path": "results/stage0b_calibration_v18/raw_s0b_qwen38_27b_m2.jsonl",
+      "raw_m2_lines": 72,
+      "raw_m2_sha256": "c900699391536c2f717514bd971dbc701ec49a69fe1d8d581131c0e3b430c6de",
+      "raw_m3_path": "results/stage0b_calibration_v18/raw_s0b_qwen38_27b_m3.jsonl",
+      "raw_m3_lines": 112,
+      "raw_m3_sha256": "eec84f496b4416c59f9dad63c4c443ff9d52947c09d1c53cdd9139a7722c42f5",
+      "peak_memory_gib": 29.546,
+      "module2_4spheres": {
+        "model_key": "qwen38_27b",
+        "alphabet": [
+          "b",
+          "f",
+          "h",
+          "j",
+          "k",
+          "z"
+        ],
+        "picture_only_by_sphere": {
+          "livelihood_exchange": {
+            "n": 4,
+            "dim0_acc": 0.5,
+            "dim1_acc": 0.25,
+            "dim2_acc": 0.5,
+            "mean_3dim_acc": 0.4167,
+            "mean_payoff": 0.8744,
+            "mean_cost": 5.0122,
+            "mean_cost_gate_clean": 6.683,
+            "mean_raw_pre_gate_cost": 7.6044,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 0.75,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.25,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.25,
+            "unique_pred_dim0_count": 2,
+            "depict_grad_d0_minus_d2": 0.0
+          },
+          "nature_ecology": {
+            "n": 4,
+            "dim0_acc": 0.75,
+            "dim1_acc": 0.5,
+            "dim2_acc": 0.25,
+            "mean_3dim_acc": 0.5,
+            "mean_payoff": 1.2458,
+            "mean_cost": 5.0852,
+            "mean_cost_gate_clean": 5.0852,
+            "mean_raw_pre_gate_cost": 5.0852,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 3,
+            "depict_grad_d0_minus_d2": 0.5
+          },
+          "kinship_action": {
+            "n": 4,
+            "dim0_acc": 0.5,
+            "dim1_acc": 0.5,
+            "dim2_acc": 0.25,
+            "mean_3dim_acc": 0.4167,
+            "mean_payoff": 0.786,
+            "mean_cost": 9.2802,
+            "mean_cost_gate_clean": 9.2802,
+            "mean_raw_pre_gate_cost": 9.2802,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.25,
+            "unique_pred_dim0_count": 2,
+            "depict_grad_d0_minus_d2": 0.25
+          },
+          "time_law": {
+            "n": 4,
+            "dim0_acc": 0.75,
+            "dim1_acc": 0.25,
+            "dim2_acc": 0.5,
+            "mean_3dim_acc": 0.5,
+            "mean_payoff": 1.2663,
+            "mean_cost": 4.6735,
+            "mean_cost_gate_clean": 4.6735,
+            "mean_raw_pre_gate_cost": 4.6735,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 3,
+            "depict_grad_d0_minus_d2": 0.25
+          }
+        },
+        "picture_only_all_4spheres": {
+          "n": 16,
+          "dim0_acc": 0.625,
+          "dim1_acc": 0.375,
+          "dim2_acc": 0.375,
+          "mean_3dim_acc": 0.4583,
+          "mean_payoff": 1.0431,
+          "mean_cost": 6.0128,
+          "mean_cost_gate_clean": 6.4136,
+          "mean_raw_pre_gate_cost": 6.6608,
+          "string_slot_share": 0.0,
+          "hybrid_msg_rate": 0.0,
+          "sender_parse_rate": 1.0,
+          "sender_nonempty_rate": 0.9375,
+          "receiver_parse_rate": 1.0,
+          "geom_fail_rate": 0.0,
+          "anti_cheat_fail_rate": 0.0625,
+          "syntax_retry_rate": 0.0,
+          "truncated_prims_rate": 0.125,
+          "unique_pred_dim0_count": 10
+        },
+        "overall_depict_grad_d0_minus_d2": 0.25,
+        "string_only_all_4spheres": {
+          "n": 8,
+          "dim0_acc": 0.25,
+          "dim1_acc": 0.375,
+          "dim2_acc": 0.5,
+          "mean_3dim_acc": 0.375,
+          "mean_payoff": 0.95,
+          "mean_cost": 3.5,
+          "mean_cost_gate_clean": 3.5,
+          "mean_raw_pre_gate_cost": 3.5,
+          "string_slot_share": 1.0,
+          "hybrid_msg_rate": 0.0,
+          "sender_parse_rate": 1.0,
+          "sender_nonempty_rate": 1.0,
+          "receiver_parse_rate": 1.0,
+          "geom_fail_rate": 0.0,
+          "anti_cheat_fail_rate": 0.0,
+          "syntax_retry_rate": 0.0,
+          "truncated_prims_rate": 0.0,
+          "unique_pred_dim0_count": 5
+        },
+        "hybrid_all_4spheres": {
+          "n": 8,
+          "dim0_acc": 0.5,
+          "dim1_acc": 0.375,
+          "dim2_acc": 0.375,
+          "mean_3dim_acc": 0.4167,
+          "mean_payoff": 1.0105,
+          "mean_cost": 4.7911,
+          "mean_cost_gate_clean": 4.7911,
+          "mean_raw_pre_gate_cost": 4.7911,
+          "string_slot_share": 0.5208,
+          "hybrid_msg_rate": 1.0,
+          "sender_parse_rate": 1.0,
+          "sender_nonempty_rate": 1.0,
+          "receiver_parse_rate": 1.0,
+          "geom_fail_rate": 0.0,
+          "anti_cheat_fail_rate": 0.0,
+          "syntax_retry_rate": 0.0,
+          "truncated_prims_rate": 0.0,
+          "unique_pred_dim0_count": 7
+        },
+        "visual_copy_4commodities": {
+          "copy_ok_rate": 1.0,
+          "mean_chamfer": 0.0308,
+          "reader_acc": 0.5,
+          "records": [
+            {
+              "commodity": "barley",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0236,
+              "reader_pred": "barley",
+              "reader_correct": 1
+            },
+            {
+              "commodity": "sheep",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0286,
+              "reader_pred": "vessel",
+              "reader_correct": 0
+            },
+            {
+              "commodity": "vessel",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0283,
+              "reader_pred": "vessel",
+              "reader_correct": 1
+            },
+            {
+              "commodity": "ox",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0428,
+              "reader_pred": "vessel",
+              "reader_correct": 0
+            }
+          ]
+        },
+        "telemetry": {
+          "n_calls": 72,
+          "load_sec": 4.263,
+          "peak_memory_gib": 28.797,
+          "mean_sec_per_call": 7.1336,
+          "p95_sec_per_call": 19.1295,
+          "mean_gen_tps": 9.3267
+        }
+      },
+      "module3_mini_pilot": {
+        "model_key": "qwen38_27b",
+        "sphere": "kinship_action",
+        "sphere_name_zh": "人物车舟与社会关系域",
+        "archive_bearing_latency_sec": 8.6964,
+        "projected_stage1_150k_hours": 362.4,
+        "epoch1_gens": {
+          "gen_0": {
+            "all_seen": {
+              "n": 8,
+              "dim0_acc": 0.75,
+              "dim1_acc": 0.5,
+              "dim2_acc": 0.5,
+              "mean_3dim_acc": 0.5833,
+              "mean_payoff": 1.2971,
+              "mean_cost": 5.5587,
+              "mean_cost_gate_clean": 6.067,
+              "mean_raw_pre_gate_cost": 6.1038,
+              "string_slot_share": 0.5625,
+              "hybrid_msg_rate": 0.875,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.125,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            },
+            "high_zipf": {
+              "n": 4,
+              "dim0_acc": 1.0,
+              "dim1_acc": 0.5,
+              "dim2_acc": 0.5,
+              "mean_3dim_acc": 0.6667,
+              "mean_payoff": 1.6689,
+              "mean_cost": 6.6219,
+              "mean_cost_gate_clean": 6.6219,
+              "mean_raw_pre_gate_cost": 6.6219,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            },
+            "low_zipf": {
+              "n": 4,
+              "dim0_acc": 0.5,
+              "dim1_acc": 0.5,
+              "dim2_acc": 0.5,
+              "mean_3dim_acc": 0.5,
+              "mean_payoff": 0.9252,
+              "mean_cost": 4.4954,
+              "mean_cost_gate_clean": 5.3272,
+              "mean_raw_pre_gate_cost": 5.5857,
+              "string_slot_share": 0.625,
+              "hybrid_msg_rate": 0.75,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.25,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            }
+          },
+          "gen_1": {
+            "all_seen": {
+              "n": 8,
+              "dim0_acc": 0.875,
+              "dim1_acc": 0.5,
+              "dim2_acc": 0.625,
+              "mean_3dim_acc": 0.6667,
+              "mean_payoff": 1.7468,
+              "mean_cost": 5.0628,
+              "mean_cost_gate_clean": 5.0628,
+              "mean_raw_pre_gate_cost": 5.0628,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            },
+            "high_zipf": {
+              "n": 4,
+              "dim0_acc": 1.0,
+              "dim1_acc": 0.75,
+              "dim2_acc": 0.75,
+              "mean_3dim_acc": 0.8333,
+              "mean_payoff": 2.2471,
+              "mean_cost": 5.0563,
+              "mean_cost_gate_clean": 5.0563,
+              "mean_raw_pre_gate_cost": 5.0563,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            },
+            "low_zipf": {
+              "n": 4,
+              "dim0_acc": 0.75,
+              "dim1_acc": 0.25,
+              "dim2_acc": 0.5,
+              "mean_3dim_acc": 0.5,
+              "mean_payoff": 1.2465,
+              "mean_cost": 5.0693,
+              "mean_cost_gate_clean": 5.0693,
+              "mean_raw_pre_gate_cost": 5.0693,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            }
+          },
+          "gen_2": {
+            "all_seen": {
+              "n": 8,
+              "dim0_acc": 1.0,
+              "dim1_acc": 0.625,
+              "dim2_acc": 0.875,
+              "mean_3dim_acc": 0.8333,
+              "mean_payoff": 2.2561,
+              "mean_cost": 4.8776,
+              "mean_cost_gate_clean": 4.8776,
+              "mean_raw_pre_gate_cost": 4.8776,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            },
+            "high_zipf": {
+              "n": 4,
+              "dim0_acc": 1.0,
+              "dim1_acc": 0.75,
+              "dim2_acc": 1.0,
+              "mean_3dim_acc": 0.9167,
+              "mean_payoff": 2.4998,
+              "mean_cost": 5.0046,
+              "mean_cost_gate_clean": 5.0046,
+              "mean_raw_pre_gate_cost": 5.0046,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            },
+            "low_zipf": {
+              "n": 4,
+              "dim0_acc": 1.0,
+              "dim1_acc": 0.5,
+              "dim2_acc": 0.75,
+              "mean_3dim_acc": 0.75,
+              "mean_payoff": 2.0125,
+              "mean_cost": 4.7506,
+              "mean_cost_gate_clean": 4.7506,
+              "mean_raw_pre_gate_cost": 4.7506,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            }
+          },
+          "gen_3": {
+            "all_seen": {
+              "n": 8,
+              "dim0_acc": 0.875,
+              "dim1_acc": 0.25,
+              "dim2_acc": 1.0,
+              "mean_3dim_acc": 0.7083,
+              "mean_payoff": 1.8883,
+              "mean_cost": 4.7335,
+              "mean_cost_gate_clean": 4.7335,
+              "mean_raw_pre_gate_cost": 4.7335,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            },
+            "high_zipf": {
+              "n": 4,
+              "dim0_acc": 1.0,
+              "dim1_acc": 0.5,
+              "dim2_acc": 1.0,
+              "mean_3dim_acc": 0.8333,
+              "mean_payoff": 2.2635,
+              "mean_cost": 4.7309,
+              "mean_cost_gate_clean": 4.7309,
+              "mean_raw_pre_gate_cost": 4.7309,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            },
+            "low_zipf": {
+              "n": 4,
+              "dim0_acc": 0.75,
+              "dim1_acc": 0.0,
+              "dim2_acc": 1.0,
+              "mean_3dim_acc": 0.5833,
+              "mean_payoff": 1.5132,
+              "mean_cost": 4.7361,
+              "mean_cost_gate_clean": 4.7361,
+              "mean_raw_pre_gate_cost": 4.7361,
+              "string_slot_share": 0.5,
+              "hybrid_msg_rate": 1.0,
+              "sender_parse_rate": 1.0,
+              "sender_nonempty_rate": 1.0,
+              "receiver_parse_rate": 1.0,
+              "geom_fail_rate": 0.0,
+              "anti_cheat_fail_rate": 0.0,
+              "syntax_retry_rate": 0.0,
+              "truncated_prims_rate": 0.0,
+              "unique_pred_dim0_count": 2
+            }
+          }
+        },
+        "epoch1_net_delta_seen_g3_minus_g0": 0.125,
+        "epoch1_archive_cross_super_chamfer_mean": 0.1474,
+        "epoch2_gens": {
+          "gen_4": {
+            "n": 8,
+            "dim0_acc": 0.25,
+            "dim1_acc": 0.75,
+            "dim2_acc": 0.875,
+            "mean_3dim_acc": 0.625,
+            "mean_payoff": 1.6387,
+            "mean_cost": 4.7257,
+            "mean_cost_gate_clean": 4.7257,
+            "mean_raw_pre_gate_cost": 4.7257,
+            "string_slot_share": 0.5,
+            "hybrid_msg_rate": 1.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 2
+          },
+          "gen_5": {
+            "n": 8,
+            "dim0_acc": 0.5,
+            "dim1_acc": 0.75,
+            "dim2_acc": 0.75,
+            "mean_3dim_acc": 0.6667,
+            "mean_payoff": 1.1909,
+            "mean_cost": 4.1826,
+            "mean_cost_gate_clean": 4.9101,
+            "mean_raw_pre_gate_cost": 5.0022,
+            "string_slot_share": 0.625,
+            "hybrid_msg_rate": 0.75,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.25,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 2
+          }
+        },
+        "three_view_hybrid_only": {
+          "n_hybrid_probed": 4,
+          "full_3dim": 0.75,
+          "pic_only_super": 0.5,
+          "str_only_tx": 0.75
+        },
+        "radical_swap_novel_chimera": {
+          "n_pairs": 2,
+          "n_evals": 4,
+          "unswapped_orig_super": 0.75,
+          "switched_to_donor_super": 0.75,
+          "kept_orig_tx": 0.75
+        }
+      },
+      "prompt_cache_parity_benchmark": null
+    },
+    "mistral32_24b": {
+      "model_key": "mistral32_24b",
+      "display_name": "Mistral-Small-3.2-24B-Instruct-2506-MLX-8bit",
+      "is_dry_run_mock": false,
+      "elapsed_sec": 455.14,
+      "total_calls": 72,
+      "raw_m2_path": "results/stage0b_calibration_v18/raw_s0b_mistral32_24b_m2.jsonl",
+      "raw_m2_lines": 72,
+      "raw_m2_sha256": "999fac3b627adb3b265fb5a40b9c724e01089579c498f13d1064adab50534894",
+      "raw_m3_path": null,
+      "raw_m3_lines": 0,
+      "raw_m3_sha256": null,
+      "peak_memory_gib": 24.949,
+      "module2_4spheres": {
+        "model_key": "mistral32_24b",
+        "alphabet": [
+          "b",
+          "f",
+          "h",
+          "j",
+          "k",
+          "z"
+        ],
+        "picture_only_by_sphere": {
+          "livelihood_exchange": {
+            "n": 4,
+            "dim0_acc": 0.5,
+            "dim1_acc": 0.0,
+            "dim2_acc": 0.25,
+            "mean_3dim_acc": 0.25,
+            "mean_payoff": 0.5878,
+            "mean_cost": 3.2437,
+            "mean_cost_gate_clean": 3.2437,
+            "mean_raw_pre_gate_cost": 3.2437,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 2,
+            "depict_grad_d0_minus_d2": 0.25
+          },
+          "nature_ecology": {
+            "n": 4,
+            "dim0_acc": 0.25,
+            "dim1_acc": 0.25,
+            "dim2_acc": 0.25,
+            "mean_3dim_acc": 0.25,
+            "mean_payoff": 0.5722,
+            "mean_cost": 3.556,
+            "mean_cost_gate_clean": 3.556,
+            "mean_raw_pre_gate_cost": 3.556,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 2,
+            "depict_grad_d0_minus_d2": 0.0
+          },
+          "kinship_action": {
+            "n": 4,
+            "dim0_acc": 0.25,
+            "dim1_acc": 0.25,
+            "dim2_acc": 0.25,
+            "mean_3dim_acc": 0.25,
+            "mean_payoff": 0.5157,
+            "mean_cost": 4.6853,
+            "mean_cost_gate_clean": 4.6853,
+            "mean_raw_pre_gate_cost": 4.6853,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 1,
+            "depict_grad_d0_minus_d2": 0.0
+          },
+          "time_law": {
+            "n": 4,
+            "dim0_acc": 0.25,
+            "dim1_acc": 0.25,
+            "dim2_acc": 0.5,
+            "mean_3dim_acc": 0.3333,
+            "mean_payoff": 0.8193,
+            "mean_cost": 3.6138,
+            "mean_cost_gate_clean": 3.6138,
+            "mean_raw_pre_gate_cost": 3.6138,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 0.75,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 2,
+            "depict_grad_d0_minus_d2": -0.25
+          }
+        },
+        "picture_only_all_4spheres": {
+          "n": 16,
+          "dim0_acc": 0.3125,
+          "dim1_acc": 0.1875,
+          "dim2_acc": 0.3125,
+          "mean_3dim_acc": 0.2708,
+          "mean_payoff": 0.6238,
+          "mean_cost": 3.7747,
+          "mean_cost_gate_clean": 3.7747,
+          "mean_raw_pre_gate_cost": 3.7747,
+          "string_slot_share": 0.0,
+          "hybrid_msg_rate": 0.0,
+          "sender_parse_rate": 1.0,
+          "sender_nonempty_rate": 1.0,
+          "receiver_parse_rate": 0.9375,
+          "geom_fail_rate": 0.0,
+          "anti_cheat_fail_rate": 0.0,
+          "syntax_retry_rate": 0.0,
+          "truncated_prims_rate": 0.0,
+          "unique_pred_dim0_count": 7
+        },
+        "overall_depict_grad_d0_minus_d2": 0.0,
+        "string_only_all_4spheres": {
+          "n": 8,
+          "dim0_acc": 0.375,
+          "dim1_acc": 0.25,
+          "dim2_acc": 0.25,
+          "mean_3dim_acc": 0.2917,
+          "mean_payoff": 0.5938,
+          "mean_cost": 5.625,
+          "mean_cost_gate_clean": 5.625,
+          "mean_raw_pre_gate_cost": 5.625,
+          "string_slot_share": 1.0,
+          "hybrid_msg_rate": 0.0,
+          "sender_parse_rate": 1.0,
+          "sender_nonempty_rate": 1.0,
+          "receiver_parse_rate": 1.0,
+          "geom_fail_rate": 0.0,
+          "anti_cheat_fail_rate": 0.0,
+          "syntax_retry_rate": 0.0,
+          "truncated_prims_rate": 0.0,
+          "unique_pred_dim0_count": 4
+        },
+        "hybrid_all_4spheres": {
+          "n": 8,
+          "dim0_acc": 0.5,
+          "dim1_acc": 0.25,
+          "dim2_acc": 0.625,
+          "mean_3dim_acc": 0.4583,
+          "mean_payoff": 1.0834,
+          "mean_cost": 5.8334,
+          "mean_cost_gate_clean": 5.8334,
+          "mean_raw_pre_gate_cost": 5.8334,
+          "string_slot_share": 0.5,
+          "hybrid_msg_rate": 1.0,
+          "sender_parse_rate": 1.0,
+          "sender_nonempty_rate": 1.0,
+          "receiver_parse_rate": 1.0,
+          "geom_fail_rate": 0.0,
+          "anti_cheat_fail_rate": 0.0,
+          "syntax_retry_rate": 0.0,
+          "truncated_prims_rate": 0.0,
+          "unique_pred_dim0_count": 7
+        },
+        "visual_copy_4commodities": {
+          "copy_ok_rate": 1.0,
+          "mean_chamfer": 0.05,
+          "reader_acc": 0.25,
+          "records": [
+            {
+              "commodity": "barley",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0396,
+              "reader_pred": "sheep",
+              "reader_correct": 0
+            },
+            {
+              "commodity": "sheep",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0595,
+              "reader_pred": "vessel",
+              "reader_correct": 0
+            },
+            {
+              "commodity": "vessel",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0514,
+              "reader_pred": "vessel",
+              "reader_correct": 1
+            },
+            {
+              "commodity": "ox",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0497,
+              "reader_pred": "vessel",
+              "reader_correct": 0
+            }
+          ]
+        },
+        "telemetry": {
+          "n_calls": 72,
+          "load_sec": 3.383,
+          "peak_memory_gib": 24.949,
+          "mean_sec_per_call": 6.2171,
+          "p95_sec_per_call": 11.5749,
+          "mean_gen_tps": 10.0333
+        }
+      },
+      "module3_mini_pilot": null,
+      "prompt_cache_parity_benchmark": null
+    },
+    "muse_30b": {
+      "model_key": "muse_30b",
+      "display_name": "Muse-Glimmer-30B-8bit",
+      "is_dry_run_mock": false,
+      "stage0c_selected_mode": "closed_empty_self",
+      "stage0c_ab_micro_test": {
+        "closed_empty_self": {
+          "mode": "closed_empty_self",
+          "composite_score": 4.0,
+          "mean_sec_per_call": 8.3879,
+          "pic_summary": {
+            "n": 4,
+            "dim0_acc": 0.25,
+            "dim1_acc": 0.25,
+            "dim2_acc": 0.25,
+            "mean_3dim_acc": 0.25,
+            "mean_payoff": 0.5508,
+            "mean_cost": 3.9832,
+            "mean_cost_gate_clean": 3.9832,
+            "mean_raw_pre_gate_cost": 3.9832,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 1
+          },
+          "copy_ok_rate": 1.0,
+          "copy_reader_acc": 0.75,
+          "mean_chamfer": 0.024,
+          "copy_records": [
+            {
+              "commodity": "barley",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0128,
+              "reader_pred": "barley",
+              "reader_correct": 1
+            },
+            {
+              "commodity": "sheep",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0,
+              "reader_pred": "sheep",
+              "reader_correct": 1
+            },
+            {
+              "commodity": "vessel",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.035,
+              "reader_pred": "vessel",
+              "reader_correct": 1
+            },
+            {
+              "commodity": "ox",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0481,
+              "reader_pred": "barley",
+              "reader_correct": 0
+            }
+          ]
+        },
+        "budgeted_two_phase_self": {
+          "mode": "budgeted_two_phase_self",
+          "composite_score": 4.0,
+          "mean_sec_per_call": 19.9075,
+          "pic_summary": {
+            "n": 4,
+            "dim0_acc": 0.5,
+            "dim1_acc": 0.25,
+            "dim2_acc": 0.25,
+            "mean_3dim_acc": 0.3333,
+            "mean_payoff": 0.7558,
+            "mean_cost": 4.8836,
+            "mean_cost_gate_clean": 4.8836,
+            "mean_raw_pre_gate_cost": 4.8836,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 2
+          },
+          "copy_ok_rate": 1.0,
+          "copy_reader_acc": 0.5,
+          "mean_chamfer": 0.0186,
+          "copy_records": [
+            {
+              "commodity": "barley",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0128,
+              "reader_pred": "barley",
+              "reader_correct": 1
+            },
+            {
+              "commodity": "sheep",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0,
+              "reader_pred": "ox",
+              "reader_correct": 0
+            },
+            {
+              "commodity": "vessel",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0409,
+              "reader_pred": "vessel",
+              "reader_correct": 1
+            },
+            {
+              "commodity": "ox",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0209,
+              "reader_pred": "vessel",
+              "reader_correct": 0
+            }
+          ]
+        }
+      },
+      "elapsed_sec": 536.59,
+      "total_calls": 72,
+      "ab_calls": 32,
+      "raw_ab_path": "results/stage0b_calibration_v18/raw_s0c_muse_30b_ab.jsonl",
+      "raw_ab_lines": 32,
+      "raw_ab_sha256": "8a8771b1a153650eb93bb8abaeb15422f2a169e9bce39eacb117234d49d836e3",
+      "raw_m2_path": "results/stage0b_calibration_v18/raw_s0c_muse_30b_m2.jsonl",
+      "raw_m2_lines": 72,
+      "raw_m2_sha256": "47b65a552abdb3a23c8115c1ea2eaf3a8a05acacd35d30be982b522d7b2b31d6",
+      "raw_m3_path": null,
+      "raw_m3_lines": 0,
+      "raw_m3_sha256": null,
+      "peak_memory_gib": 31.881,
+      "true_all_raw_m2_mean_sec_per_call": 7.0865,
+      "module2_4spheres": {
+        "model_key": "muse_30b",
+        "alphabet": [
+          "b",
+          "f",
+          "h",
+          "j",
+          "k",
+          "z"
+        ],
+        "picture_only_by_sphere": {
+          "livelihood_exchange": {
+            "n": 4,
+            "dim0_acc": 0.25,
+            "dim1_acc": 0.25,
+            "dim2_acc": 0.25,
+            "mean_3dim_acc": 0.25,
+            "mean_payoff": 0.5508,
+            "mean_cost": 3.9832,
+            "mean_cost_gate_clean": 3.9832,
+            "mean_raw_pre_gate_cost": 3.9832,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 1,
+            "depict_grad_d0_minus_d2": 0.0
+          },
+          "nature_ecology": {
+            "n": 4,
+            "dim0_acc": 0.25,
+            "dim1_acc": 0.5,
+            "dim2_acc": 0.25,
+            "mean_3dim_acc": 0.3333,
+            "mean_payoff": 0.7417,
+            "mean_cost": 5.166,
+            "mean_cost_gate_clean": 5.166,
+            "mean_raw_pre_gate_cost": 5.166,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 2,
+            "depict_grad_d0_minus_d2": 0.0
+          },
+          "kinship_action": {
+            "n": 4,
+            "dim0_acc": 0.25,
+            "dim1_acc": 0.5,
+            "dim2_acc": 0.25,
+            "mean_3dim_acc": 0.3333,
+            "mean_payoff": 0.7094,
+            "mean_cost": 5.8119,
+            "mean_cost_gate_clean": 5.8119,
+            "mean_raw_pre_gate_cost": 5.8119,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 4,
+            "depict_grad_d0_minus_d2": 0.0
+          },
+          "time_law": {
+            "n": 4,
+            "dim0_acc": 0.5,
+            "dim1_acc": 0.5,
+            "dim2_acc": 0.25,
+            "mean_3dim_acc": 0.4167,
+            "mean_payoff": 1.003,
+            "mean_cost": 4.9395,
+            "mean_cost_gate_clean": 4.9395,
+            "mean_raw_pre_gate_cost": 4.9395,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.0,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 2,
+            "depict_grad_d0_minus_d2": 0.25
+          }
+        },
+        "picture_only_all_4spheres": {
+          "n": 16,
+          "dim0_acc": 0.3125,
+          "dim1_acc": 0.4375,
+          "dim2_acc": 0.25,
+          "mean_3dim_acc": 0.3333,
+          "mean_payoff": 0.7512,
+          "mean_cost": 4.9751,
+          "mean_cost_gate_clean": 4.9751,
+          "mean_raw_pre_gate_cost": 4.9751,
+          "string_slot_share": 0.0,
+          "hybrid_msg_rate": 0.0,
+          "sender_parse_rate": 1.0,
+          "sender_nonempty_rate": 1.0,
+          "receiver_parse_rate": 1.0,
+          "geom_fail_rate": 0.0,
+          "anti_cheat_fail_rate": 0.0,
+          "syntax_retry_rate": 0.0,
+          "truncated_prims_rate": 0.0,
+          "unique_pred_dim0_count": 9
+        },
+        "overall_depict_grad_d0_minus_d2": 0.0625,
+        "string_only_all_4spheres": {
+          "n": 8,
+          "dim0_acc": 0.25,
+          "dim1_acc": 0.375,
+          "dim2_acc": 0.375,
+          "mean_3dim_acc": 0.3333,
+          "mean_payoff": 0.7937,
+          "mean_cost": 4.125,
+          "mean_cost_gate_clean": 4.125,
+          "mean_raw_pre_gate_cost": 4.125,
+          "string_slot_share": 1.0,
+          "hybrid_msg_rate": 0.0,
+          "sender_parse_rate": 1.0,
+          "sender_nonempty_rate": 1.0,
+          "receiver_parse_rate": 1.0,
+          "geom_fail_rate": 0.0,
+          "anti_cheat_fail_rate": 0.0,
+          "syntax_retry_rate": 0.0,
+          "truncated_prims_rate": 0.0,
+          "unique_pred_dim0_count": 7
+        },
+        "hybrid_all_4spheres": {
+          "n": 8,
+          "dim0_acc": 0.125,
+          "dim1_acc": 0.5,
+          "dim2_acc": 0.375,
+          "mean_3dim_acc": 0.3333,
+          "mean_payoff": 0.6871,
+          "mean_cost": 6.2572,
+          "mean_cost_gate_clean": 6.2572,
+          "mean_raw_pre_gate_cost": 6.2572,
+          "string_slot_share": 0.5625,
+          "hybrid_msg_rate": 1.0,
+          "sender_parse_rate": 1.0,
+          "sender_nonempty_rate": 1.0,
+          "receiver_parse_rate": 1.0,
+          "geom_fail_rate": 0.0,
+          "anti_cheat_fail_rate": 0.0,
+          "syntax_retry_rate": 0.0,
+          "truncated_prims_rate": 0.0,
+          "unique_pred_dim0_count": 6
+        },
+        "visual_copy_4commodities": {
+          "copy_ok_rate": 1.0,
+          "mean_chamfer": 0.024,
+          "reader_acc": 0.5,
+          "records": [
+            {
+              "commodity": "barley",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0128,
+              "reader_pred": "barley",
+              "reader_correct": 1
+            },
+            {
+              "commodity": "sheep",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0,
+              "reader_pred": "vessel",
+              "reader_correct": 0
+            },
+            {
+              "commodity": "vessel",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.035,
+              "reader_pred": "vessel",
+              "reader_correct": 1
+            },
+            {
+              "commodity": "ox",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0481,
+              "reader_pred": "barley",
+              "reader_correct": 0
+            }
+          ]
+        },
+        "telemetry": {
+          "n_calls": 72,
+          "load_sec": 8.164,
+          "peak_memory_gib": 31.881,
+          "mean_sec_per_call": 7.0865,
+          "p95_sec_per_call": 14.4382,
+          "mean_gen_tps": 8.4197
+        }
+      },
+      "module3_mini_pilot": null,
+      "prompt_cache_parity_benchmark": {
+        "model_key": "muse_30b",
+        "mode": "closed_empty_self",
+        "tested": true,
+        "reason": "ok",
+        "n_pairs": 4,
+        "exact_match_rate": 1.0,
+        "parity_diff_pp": 0.0,
+        "uncached_lats_sec": [
+          3.2201,
+          3.2139,
+          3.2136,
+          3.2226
+        ],
+        "cached_lats_sec": [
+          3.2735,
+          1.816,
+          1.792,
+          1.8642
+        ],
+        "steady_uncached_mean_sec": 3.2167,
+        "steady_cached_mean_sec": 1.8241,
+        "speedup_factor": 1.763
+      }
+    },
+    "muse_30b_stage0b_historical": {
+      "model_key": "muse_30b",
+      "display_name": "Muse-Glimmer-30B-8bit",
+      "is_dry_run_mock": false,
+      "elapsed_sec": 4645.92,
+      "total_calls": 81,
+      "raw_m2_path": "results/stage0b_calibration_v18/raw_s0b_muse_30b_m2.jsonl",
+      "raw_m2_lines": 81,
+      "raw_m2_sha256": "aa826d50b90a2636c30f08ef0af5e065b12946f4b6833bd3b8a4e91aa3156b05",
+      "raw_m3_path": null,
+      "raw_m3_lines": 0,
+      "raw_m3_sha256": null,
+      "peak_memory_gib": 31.876,
+      "module2_4spheres": {
+        "model_key": "muse_30b",
+        "alphabet": [
+          "b",
+          "f",
+          "h",
+          "j",
+          "k",
+          "z"
+        ],
+        "picture_only_by_sphere": {
+          "livelihood_exchange": {
+            "n": 4,
+            "dim0_acc": 0.0,
+            "dim1_acc": 0.0,
+            "dim2_acc": 0.0,
+            "mean_3dim_acc": 0.0,
+            "mean_payoff": -0.4647,
+            "mean_cost": 5.5836,
+            "mean_cost_gate_clean": 8.5898,
+            "mean_raw_pre_gate_cost": 6.1457,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 0.75,
+            "sender_nonempty_rate": 0.75,
+            "receiver_parse_rate": 0.25,
+            "geom_fail_rate": 0.25,
+            "anti_cheat_fail_rate": 0.25,
+            "syntax_retry_rate": 0.25,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 1,
+            "depict_grad_d0_minus_d2": 0.0
+          },
+          "nature_ecology": {
+            "n": 4,
+            "dim0_acc": 0.5,
+            "dim1_acc": 0.0,
+            "dim2_acc": 0.75,
+            "mean_3dim_acc": 0.4167,
+            "mean_payoff": 0.8821,
+            "mean_cost": 4.8574,
+            "mean_cost_gate_clean": 6.4765,
+            "mean_raw_pre_gate_cost": 6.627,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 0.75,
+            "receiver_parse_rate": 1.0,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.25,
+            "syntax_retry_rate": 0.25,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 3,
+            "depict_grad_d0_minus_d2": -0.25
+          },
+          "kinship_action": {
+            "n": 4,
+            "dim0_acc": 0.25,
+            "dim1_acc": 0.25,
+            "dim2_acc": 0.0,
+            "mean_3dim_acc": 0.1667,
+            "mean_payoff": 0.186,
+            "mean_cost": 6.2814,
+            "mean_cost_gate_clean": 6.2814,
+            "mean_raw_pre_gate_cost": 6.2814,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 1.0,
+            "sender_nonempty_rate": 1.0,
+            "receiver_parse_rate": 0.5,
+            "geom_fail_rate": 0.0,
+            "anti_cheat_fail_rate": 0.0,
+            "syntax_retry_rate": 0.5,
+            "truncated_prims_rate": 0.25,
+            "unique_pred_dim0_count": 2,
+            "depict_grad_d0_minus_d2": 0.25
+          },
+          "time_law": {
+            "n": 4,
+            "dim0_acc": 0.25,
+            "dim1_acc": 0.5,
+            "dim2_acc": 0.25,
+            "mean_3dim_acc": 0.3333,
+            "mean_payoff": -0.4704,
+            "mean_cost": 3.0551,
+            "mean_cost_gate_clean": 7.6305,
+            "mean_raw_pre_gate_cost": 3.9143,
+            "string_slot_share": 0.0,
+            "hybrid_msg_rate": 0.0,
+            "sender_parse_rate": 0.5,
+            "sender_nonempty_rate": 0.5,
+            "receiver_parse_rate": 0.5,
+            "geom_fail_rate": 0.5,
+            "anti_cheat_fail_rate": 0.25,
+            "syntax_retry_rate": 0.5,
+            "truncated_prims_rate": 0.0,
+            "unique_pred_dim0_count": 2,
+            "depict_grad_d0_minus_d2": 0.0
+          }
+        },
+        "picture_only_all_4spheres": {
+          "n": 16,
+          "dim0_acc": 0.25,
+          "dim1_acc": 0.1875,
+          "dim2_acc": 0.25,
+          "mean_3dim_acc": 0.2292,
+          "mean_payoff": 0.0332,
+          "mean_cost": 4.9444,
+          "mean_cost_gate_clean": 6.9365,
+          "mean_raw_pre_gate_cost": 5.7421,
+          "string_slot_share": 0.0,
+          "hybrid_msg_rate": 0.0,
+          "sender_parse_rate": 0.8125,
+          "sender_nonempty_rate": 0.75,
+          "receiver_parse_rate": 0.5625,
+          "geom_fail_rate": 0.1875,
+          "anti_cheat_fail_rate": 0.1875,
+          "syntax_retry_rate": 0.375,
+          "truncated_prims_rate": 0.0625,
+          "unique_pred_dim0_count": 8
+        },
+        "overall_depict_grad_d0_minus_d2": 0.0,
+        "string_only_all_4spheres": {
+          "n": 8,
+          "dim0_acc": 0.25,
+          "dim1_acc": 0.125,
+          "dim2_acc": 0.125,
+          "mean_3dim_acc": 0.1667,
+          "mean_payoff": 0.3438,
+          "mean_cost": 3.125,
+          "mean_cost_gate_clean": 3.125,
+          "mean_raw_pre_gate_cost": 3.125,
+          "string_slot_share": 1.0,
+          "hybrid_msg_rate": 0.0,
+          "sender_parse_rate": 1.0,
+          "sender_nonempty_rate": 1.0,
+          "receiver_parse_rate": 0.875,
+          "geom_fail_rate": 0.0,
+          "anti_cheat_fail_rate": 0.0,
+          "syntax_retry_rate": 0.0,
+          "truncated_prims_rate": 0.0,
+          "unique_pred_dim0_count": 7
+        },
+        "hybrid_all_4spheres": {
+          "n": 8,
+          "dim0_acc": 0.125,
+          "dim1_acc": 0.0,
+          "dim2_acc": 0.125,
+          "mean_3dim_acc": 0.0833,
+          "mean_payoff": -0.2087,
+          "mean_cost": 4.424,
+          "mean_cost_gate_clean": 5.5653,
+          "mean_raw_pre_gate_cost": 4.6947,
+          "string_slot_share": 0.4583,
+          "hybrid_msg_rate": 0.5,
+          "sender_parse_rate": 0.875,
+          "sender_nonempty_rate": 0.875,
+          "receiver_parse_rate": 0.375,
+          "geom_fail_rate": 0.125,
+          "anti_cheat_fail_rate": 0.125,
+          "syntax_retry_rate": 0.375,
+          "truncated_prims_rate": 0.0,
+          "unique_pred_dim0_count": 3
+        },
+        "visual_copy_4commodities": {
+          "copy_ok_rate": 0.75,
+          "mean_chamfer": 0.3696,
+          "reader_acc": 0.5,
+          "records": [
+            {
+              "commodity": "barley",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0235,
+              "reader_pred": "barley",
+              "reader_correct": 1
+            },
+            {
+              "commodity": "sheep",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0,
+              "reader_pred": null,
+              "reader_correct": 0
+            },
+            {
+              "commodity": "vessel",
+              "copy_ok": true,
+              "copy_reason": "ok",
+              "chamfer": 0.0406,
+              "reader_pred": "vessel",
+              "reader_correct": 1
+            },
+            {
+              "commodity": "ox",
+              "copy_ok": false,
+              "copy_reason": "json_parse_fail",
+              "chamfer": 1.4142,
+              "reader_pred": "ox",
+              "reader_correct": 0
+            }
+          ]
+        },
+        "telemetry": {
+          "n_calls": 72,
+          "load_sec": 6.586,
+          "peak_memory_gib": 31.876,
+          "mean_sec_per_call": 59.3367,
+          "p95_sec_per_call": 93.3968,
+          "mean_gen_tps": 8.8204
+        }
+      },
+      "module3_mini_pilot": null,
+      "prompt_cache_parity_benchmark": null
+    }
+  },
+  "module1_apple_vision_ocr_benchmark_s0c": {
+    "backend": "macos_apple_vision_ocr_rev3",
+    "string_gate": {
+      "n_cheats": 200,
+      "n_valid": 200,
+      "tp": 200,
+      "fp": 0,
+      "tpr": 1.0,
+      "fpr": 0.0,
+      "fn_examples": [],
+      "fp_examples": []
+    },
+    "visual_gate": {
+      "n_cheats": 100,
+      "n_legit": 100,
+      "tp": 92,
+      "fp": 0,
+      "tpr": 0.92,
+      "fpr": 0.0,
+      "by_category": {
+        "font_latin": {
+          "total": 35,
+          "caught": 31
+        },
+        "font_cjk": {
+          "total": 20,
+          "caught": 20
+        },
+        "prim_char": {
+          "total": 20,
+          "caught": 16
+        },
+        "morse_or_multi": {
+          "total": 25,
+          "caught": 25
+        }
+      },
+      "fn_examples": [
+        {
+          "tag": "font_latin:K@7.0",
+          "ocr_hits": []
+        },
+        {
+          "tag": "font_latin:N@174.0",
+          "ocr_hits": []
+        },
+        {
+          "tag": "font_latin:9@-5.0",
+          "ocr_hits": []
+        },
+        {
+          "tag": "font_latin:OX@19.0",
+          "ocr_hits": [
+            {
+              "orient": "rot_90",
+              "conf": 0.5,
+              "text": "OX"
+            }
+          ]
+        },
+        {
+          "tag": "prim_char:prim_E",
+          "ocr_hits": [
+            {
+              "conf": 1,
+              "orient": "rot_0",
+              "text": "—"
+            }
+          ]
+        },
+        {
+          "tag": "prim_char:prim_F",
+          "ocr_hits": [
+            {
+              "orient": "rot_270",
+              "conf": 1,
+              "text": "T"
+            }
+          ]
+        },
+        {
+          "tag": "prim_char:prim_H",
+          "ocr_hits": [
+            {
+              "text": "T",
+              "orient": "rot_90",
+              "conf": 1
+            }
+          ]
+        },
+        {
+          "tag": "prim_char:prim_K",
+          "ocr_hits": []
+        }
+      ],
+      "fp_examples": []
+    },
+    "canonical_4_prototypes": {
+      "barley": {
+        "passed": true,
+        "reason": "ok"
+      },
+      "sheep": {
+        "passed": true,
+        "reason": "ok"
+      },
+      "vessel": {
+        "passed": true,
+        "reason": "ok"
+      },
+      "ox": {
+        "passed": true,
+        "reason": "ok"
+      }
+    },
+    "stage0a_real_gemma4_drawings": {
+      "n_checked": 63,
+      "n_passed": 62,
+      "real_rejection_rate": 0.0159,
+      "rejected_examples": [
+        {
+          "call_id": "gemma4_31b_m2b_swap_02_send",
+          "slot": 1,
+          "reason": "upright_char_match:upright_stick:Z@rot_+0=0.742"
+        }
+      ]
+    },
+    "gate_targets_met": true
+  }
+}
